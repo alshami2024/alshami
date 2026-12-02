@@ -1,0 +1,70 @@
+[
+  {
+    "examTitle": "الفلسفة",
+    "studentName": "جمال الشامي",
+    "deviceId": "DEV-1D1LKZ55W-mrwg89mw",
+    "submissionDate": "2026-12-02T17:57:24.080Z",
+    "mcqScore": {
+      "correct": 5,
+      "total": 5
+    },
+    "essayScore": {
+      "totalScore": 0,
+      "totalMax": 10
+    },
+    "answers": [
+      {
+        "question": "رتب تطور الفلسفة الغربية.",
+        "type": "ordering",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "1. الفلسفة اليونانية القديمة | 2. الفلسفة الوسيطة | 3. عصر النهضة | 4. الفلسفة الحديثة",
+        "correctAnswer": "1. الفلسفة اليونانية القديمة | 2. الفلسفة الوسيطة | 3. عصر النهضة | 4. الفلسفة الحديثة"
+      },
+      {
+        "question": "كيف يؤثر الفلاسفة على المجتمع؟",
+        "type": "essay",
+        "isCorrect": false,
+        "isGraded": false,
+        "maxScore": 10,
+        "answer": "من خلال الوعي واثبات الحقائق ونفي الأوهام"
+      },
+      {
+        "question": "الفلسفة تعنى دراسة الوجود والمعرفة.",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "صح"
+      },
+      {
+        "question": "ما هو هدف الفلسفة؟",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "البحث عن الحقيقة"
+      },
+      {
+        "question": "طابق بين الفلاسفة وفترات حياتهم.",
+        "type": "connection",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "ديكارت ← القرن السابع عشر | كانط ← القرن الثامن عشر | نيتشه ← القرن التاسع عشر | سارتر ← القرن العشرين",
+        "correctAnswer": "ديكارت ← القرن السابع عشر | كانط ← القرن الثامن عشر | نيتشه ← القرن التاسع عشر | سارتر ← القرن العشرين"
+      },
+      {
+        "question": "طابق بين الفلاسفة وأفكارهم.",
+        "type": "matching",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "سقراط ← الجدل | أفلاطون ← الكهف | أرسطو ← المنطق | هيجل ← التاريخ",
+        "correctAnswer": "سقراط ← الجدل | أفلاطون ← الكهف | أرسطو ← المنطق | هيجل ← التاريخ"
+      }
+    ],
+    "tabSwitchCount": 1
+  }
+]
