@@ -1,0 +1,666 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>BDSM Spectrum — اكتشف نفسك</title>
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;600;700&family=Tajawal:wght@400;500;700;800&family=Cinzel:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --crimson: #8B0000;
+    --gold: #D4AF37;
+    --gold-dim: rgba(212, 175, 55, 0.2);
+    --ivory: #FDFBF7;
+    --obsidian: #0A0A0A;
+    --charcoal: #141414;
+    --slate: #242424;
+    --muted: #888888;
+    --rose: #C0415A;
+    --glass-bg: rgba(10, 10, 10, 0.85);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+  body {
+    font-family: 'Tajawal', sans-serif;
+    background: var(--obsidian);
+    color: var(--ivory);
+    min-height: 100vh;
+    overflow-x: hidden;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Noise texture overlay */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 9999;
+  }
+
+  /* Ambient glow */
+  .ambient {
+    position: fixed;
+    width: 70vw; height: 70vw;
+    max-width: 600px; max-height: 600px;
+    border-radius: 50%;
+    filter: blur(100px);
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.6;
+  }
+  .ambient-1 { background: radial-gradient(circle, rgba(139,0,0,0.12), transparent 70%); top: -10%; right: -10%; }
+  .ambient-2 { background: radial-gradient(circle, rgba(212,175,55,0.08), transparent 70%); bottom: -10%; left: -10%; }
+
+  .screen { display: none; position: relative; z-index: 1; opacity: 0; transition: opacity 0.4s ease; flex-grow: 1; }
+  .screen.active { display: block; opacity: 1; }
+
+  /* ===== INTRO SCREEN ===== */
+  #intro {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px 20px;
+    text-align: center;
+  }
+
+  .ornament {
+    font-family: 'Cinzel', serif;
+    color: var(--gold);
+    font-size: clamp(12px, 3vw, 14px);
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    opacity: 0.8;
+    margin-bottom: 24px;
+    animation: fadeIn 1s ease both;
+  }
+
+  .main-title {
+    font-family: 'El Messiri', sans-serif;
+    font-size: clamp(48px, 12vw, 90px);
+    font-weight: 700;
+    line-height: 1.1;
+    background: linear-gradient(135deg, var(--ivory) 0%, var(--gold) 60%, var(--ivory) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: fadeUp 1s ease 0.2s both;
+    margin-bottom: 12px;
+  }
+
+  .sub-title {
+    font-family: 'Tajawal', sans-serif;
+    font-size: clamp(18px, 4vw, 24px);
+    color: var(--rose);
+    font-weight: 500;
+    animation: fadeUp 1s ease 0.4s both;
+    margin-bottom: 30px;
+  }
+
+  .divider {
+    width: 60px; height: 2px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    margin: 0 auto 30px;
+    animation: expandWidth 1s ease 0.6s both;
+  }
+
+  .intro-desc {
+    max-width: 580px;
+    font-size: clamp(15px, 3.5vw, 17px);
+    color: rgba(253, 251, 247, 0.8);
+    animation: fadeUp 1s ease 0.8s both;
+    margin-bottom: 50px;
+  }
+
+  .start-btn {
+    font-family: 'Tajawal', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 16px 48px;
+    background: rgba(212, 175, 55, 0.05);
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    border-radius: 8px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    animation: fadeUp 1s ease 1s both;
+  }
+
+  .start-btn::before {
+    content: ''; position: absolute; inset: 0;
+    background: var(--gold);
+    transform: scaleX(0); transform-origin: right;
+    transition: transform 0.4s ease; z-index: -1;
+  }
+
+  .start-btn:hover::before { transform: scaleX(1); transform-origin: left; }
+  .start-btn:hover { color: var(--obsidian); box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3); }
+
+  .intro-note {
+    margin-top: 40px; font-size: 13px; color: var(--muted);
+    animation: fadeIn 1s ease 1.2s both; max-width: 400px;
+  }
+
+  /* ===== QUIZ SCREEN ===== */
+  #quiz { min-height: 100vh; display: flex; flex-direction: column; }
+
+  .quiz-header {
+    padding: 20px 5vw;
+    border-bottom: 1px solid var(--gold-dim);
+    display: flex; align-items: center; justify-content: space-between;
+    backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    position: sticky; top: 0; z-index: 100;
+    background: var(--glass-bg);
+  }
+
+  .quiz-logo {
+    font-family: 'Cinzel', serif; font-size: clamp(12px, 3vw, 16px);
+    color: var(--gold); letter-spacing: 2px;
+  }
+
+  .progress-wrap { flex: 1; max-width: 300px; margin: 0 20px; }
+  .progress-label {
+    display: flex; justify-content: space-between;
+    font-size: 12px; color: var(--muted); margin-bottom: 6px;
+  }
+  .progress-bar { height: 4px; background: var(--slate); border-radius: 4px; overflow: hidden; }
+  .progress-fill {
+    height: 100%; background: linear-gradient(90deg, var(--crimson), var(--gold));
+    border-radius: 4px; transition: width 0.5s ease-out;
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+  }
+
+  .question-count { font-family: 'Cinzel', serif; font-size: clamp(16px, 4vw, 20px); color: var(--gold); }
+
+  .question-area {
+    flex: 1; display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    padding: 40px 20px; max-width: 800px; margin: 0 auto; width: 100%;
+  }
+
+  .question-category {
+    font-family: 'Tajawal', sans-serif; font-size: 13px; font-weight: 700;
+    letter-spacing: 2px; color: var(--rose); margin-bottom: 16px;
+    background: rgba(192, 65, 90, 0.1); padding: 4px 12px; border-radius: 20px;
+  }
+
+  .question-text {
+    font-family: 'El Messiri', sans-serif;
+    font-size: clamp(24px, 6vw, 36px);
+    text-align: center; line-height: 1.4; color: var(--ivory);
+    margin-bottom: 40px; max-width: 680px;
+  }
+
+  /* Answers */
+  .answers-grid {
+    display: grid; grid-template-columns: repeat(2, 1fr);
+    gap: 16px; width: 100%; max-width: 680px;
+  }
+
+  .answer-btn {
+    background: var(--charcoal); border: 1px solid var(--slate);
+    padding: 16px 20px; border-radius: 12px; cursor: pointer;
+    text-align: right; color: rgba(253, 251, 247, 0.85);
+    font-family: 'Tajawal', sans-serif; font-size: clamp(14px, 3.5vw, 16px);
+    transition: all 0.3s ease; display: flex; align-items: center; gap: 16px;
+  }
+
+  .answer-btn:hover {
+    border-color: var(--gold-dim); background: rgba(212, 175, 55, 0.03);
+    transform: translateY(-2px);
+  }
+
+  .answer-btn.selected {
+    border-color: var(--gold); background: rgba(212, 175, 55, 0.1);
+    color: var(--gold); box-shadow: 0 4px 20px rgba(212, 175, 55, 0.15);
+  }
+
+  .answer-icon {
+    width: 36px; height: 36px; border-radius: 50%;
+    background: var(--slate); display: flex; align-items: center; justify-content: center;
+    font-size: 16px; flex-shrink: 0; transition: all 0.3s ease; color: var(--muted);
+  }
+
+  .answer-btn.selected .answer-icon { background: var(--gold); color: var(--obsidian); }
+
+  /* Scale Slider */
+  .scale-wrap { width: 100%; max-width: 600px; margin-top: 10px; }
+  .scale-labels {
+    display: flex; justify-content: space-between; margin-bottom: 16px;
+    font-size: clamp(12px, 3vw, 14px); color: var(--muted); font-weight: 500;
+  }
+  .scale-labels span { flex: 1; text-align: center; }
+  .scale-labels span:first-child { text-align: right; }
+  .scale-labels span:last-child { text-align: left; }
+
+  .scale-track {
+    display: flex; justify-content: space-between; align-items: center;
+    position: relative; padding: 0 10px;
+  }
+  .scale-track::before {
+    content: ''; position: absolute; top: 50%; left: 0; right: 0;
+    height: 2px; background: var(--slate); transform: translateY(-50%); z-index: 0;
+  }
+
+  .scale-dot {
+    width: clamp(40px, 12vw, 50px); height: clamp(40px, 12vw, 50px);
+    border-radius: 50%; border: 2px solid var(--slate);
+    background: var(--charcoal); cursor: pointer; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex; align-items: center; justify-content: center;
+    font-size: clamp(16px, 4vw, 20px); color: var(--muted);
+    font-family: 'Cinzel', serif; position: relative; z-index: 1;
+  }
+
+  .scale-dot:hover { border-color: var(--gold); color: var(--gold); transform: scale(1.1); }
+  .scale-dot.active {
+    background: var(--gold); border-color: var(--gold);
+    color: var(--obsidian); font-weight: bold; transform: scale(1.15);
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+  }
+
+  /* Navigation */
+  .quiz-nav { display: flex; justify-content: center; gap: 16px; margin-top: 50px; width: 100%; max-width: 680px; }
+  .nav-btn {
+    font-family: 'Tajawal', sans-serif; font-size: 15px; font-weight: 700;
+    padding: 14px 32px; border-radius: 8px; cursor: pointer;
+    transition: all 0.3s ease; border: none; display: flex; align-items: center; justify-content: center; gap: 8px;
+  }
+  .nav-prev { background: transparent; border: 1px solid var(--slate); color: var(--muted); }
+  .nav-prev:hover { border-color: var(--gold); color: var(--gold); }
+  .nav-next { background: var(--crimson); color: var(--ivory); flex: 1; max-width: 200px; }
+  .nav-next:hover { background: #A00000; box-shadow: 0 4px 15px rgba(139, 0, 0, 0.4); }
+  .nav-next:disabled { opacity: 0.4; cursor: not-allowed; box-shadow: none; }
+  
+  /* Pulse animation for next button */
+  @keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.03); box-shadow: 0 0 15px var(--gold); } 100% { transform: scale(1); } }
+  .nav-next.ready { background: var(--gold); color: var(--obsidian); animation: pulse 1.5s infinite; }
+
+  /* ===== RESULTS SCREEN ===== */
+  #results { 
+    min-height: 100vh; 
+    padding: 60px 20px 20px; 
+    max-width: 900px; 
+    margin: 0 auto; 
+    display: flex;
+    flex-direction: column;
+  }
+  .results-header { text-align: center; margin-bottom: 50px; }
+  .results-subtitle { color: var(--gold); font-size: 14px; letter-spacing: 2px; margin-bottom: 8px; font-weight: 700; }
+  .results-title {
+    font-family: 'El Messiri', sans-serif; font-size: clamp(32px, 8vw, 56px);
+    background: linear-gradient(135deg, var(--ivory), var(--gold));
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  }
+
+  .dom-type-section {
+    background: linear-gradient(180deg, rgba(20,20,20,0.8) 0%, rgba(10,10,10,0.9) 100%);
+    border: 1px solid var(--gold-dim); border-radius: 16px;
+    padding: clamp(30px, 6vw, 50px); margin-bottom: 40px; text-align: center;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+  }
+
+  .dom-type-label { font-size: 13px; color: var(--muted); margin-bottom: 12px; letter-spacing: 1px; }
+  .dom-type-name { font-family: 'El Messiri', sans-serif; font-size: clamp(28px, 6vw, 48px); color: var(--gold); margin-bottom: 20px; }
+  .dom-type-desc { font-size: clamp(15px, 3.5vw, 18px); color: rgba(253, 251, 247, 0.8); max-width: 600px; margin: 0 auto; }
+
+  .traits-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px; margin-bottom: 40px;
+  }
+
+  .trait-card {
+    background: var(--charcoal); border: 1px solid var(--slate);
+    border-radius: 12px; padding: 24px; transition: transform 0.3s ease, border-color 0.3s ease;
+  }
+  .trait-card:hover { transform: translateY(-4px); border-color: var(--color, var(--gold)); }
+
+  .trait-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+  .trait-name { font-family: 'Tajawal', sans-serif; font-size: 16px; font-weight: 700; color: var(--color, var(--gold)); }
+  .trait-percent { font-family: 'Cinzel', serif; font-size: 24px; font-weight: 700; color: var(--ivory); }
+
+  .trait-bar-wrap { height: 6px; background: var(--slate); border-radius: 6px; margin-bottom: 12px; overflow: hidden; }
+  .trait-bar-fill {
+    height: 100%; background: var(--color, var(--gold)); border-radius: 6px;
+    transition: width 1.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .trait-label { font-size: 13px; color: var(--muted); }
+
+  .compat-section {
+    border: 1px solid rgba(192,65,90,0.3); border-radius: 12px;
+    padding: 30px; margin-bottom: 40px; background: rgba(192,65,90,0.05);
+    text-align: center;
+  }
+  .compat-title { font-size: 15px; font-weight: 700; color: var(--rose); margin-bottom: 12px; }
+  .compat-text { font-size: 15px; color: rgba(253, 251, 247, 0.8); }
+
+  .retry-btn {
+    display: flex; margin: 0 auto; padding: 16px 40px;
+    background: transparent; border: 1px solid var(--gold); border-radius: 8px;
+    color: var(--gold); font-family: 'Tajawal', sans-serif; font-weight: 700;
+    cursor: pointer; transition: all 0.3s ease;
+  }
+  .retry-btn:hover { background: rgba(212, 175, 55, 0.1); transform: translateY(-2px); }
+
+  .disclaimer { text-align: center; font-size: 12px; color: var(--muted); margin-top: 40px; }
+
+  /* ===== COPYRIGHT FOOTER ===== */
+  .copyright-footer {
+    text-align: center;
+    font-family: 'Cinzel', serif;
+    font-size: 12px;
+    color: rgba(212, 175, 55, 0.4);
+    letter-spacing: 4px;
+    margin-top: auto; /* Pushes it to the very bottom */
+    padding-top: 50px;
+    padding-bottom: 20px;
+    width: 100%;
+    animation: fadeIn 1.5s ease both;
+  }
+
+  /* Animations */
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes expandWidth { from { width: 0; } to { width: 60px; } }
+  
+  .q-animate { animation: fadeIn 0.4s ease-out both; }
+
+  /* Mobile Adjustments */
+  @media (max-width: 600px) {
+    .answers-grid { grid-template-columns: 1fr; }
+    .quiz-header { padding: 16px 20px; }
+    .progress-wrap { display: none; }
+    .quiz-nav { flex-direction: row-reverse; } 
+    .nav-btn { flex: 1; max-width: none; }
+    .trait-card { padding: 20px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="ambient ambient-1"></div>
+<div class="ambient ambient-2"></div>
+
+<section id="intro" class="screen active">
+  <div class="ornament">◆ BDSM SPECTRUM ◆</div>
+  <h1 class="main-title">اكتشف<br>هويّتك</h1>
+  <p class="sub-title">اختبار الشخصية الحميمة</p>
+  <div class="divider"></div>
+  <p class="intro-desc">
+    هذا الاختبار مصمّم بدقة علمية ونفسية لمساعدتك على فهم طبيعتك وميولك في العلاقات الحميمة. لا توجد إجابات صحيحة أو خاطئة — فقط أنت وحقيقتك.
+  </p>
+  <button class="start-btn" onclick="startQuiz()">ابدأ الاختبار</button>
+  <p class="intro-note">
+    هذا الاختبار للبالغين فقط (+21). جميع الإجابات تُعالج محلياً على جهازك لضمان الخصوصية التامة.
+  </p>
+  
+  <div class="copyright-footer">ALSHAMI © 2026</div>
+</section>
+
+<section id="quiz" class="screen">
+  <header class="quiz-header">
+    <div class="quiz-logo">SPECTRUM</div>
+    <div class="progress-wrap">
+      <div class="progress-label">
+        <span>التقدم</span>
+        <span id="prog-text">0%</span>
+      </div>
+      <div class="progress-bar">
+        <div class="progress-fill" id="progress-fill" style="width:0%"></div>
+      </div>
+    </div>
+    <div class="question-count" id="q-counter">1 / 22</div>
+  </header>
+
+  <div class="question-area" id="question-area">
+    </div>
+
+  <div class="copyright-footer">ALSHAMI © 2026</div>
+</section>
+
+<section id="results" class="screen">
+  <div class="results-header">
+    <p class="results-subtitle">◆ نتيجتك التحليلية ◆</p>
+    <h2 class="results-title">صورتك الكاملة</h2>
+  </div>
+
+  <div class="dom-type-section" id="dom-type-section">
+    <p class="dom-type-label">النمط المهيمن الأساسي</p>
+    <h3 class="dom-type-name" id="dom-name">—</h3>
+    <p class="dom-type-desc" id="dom-desc">—</p>
+  </div>
+
+  <div class="traits-grid" id="traits-grid"></div>
+
+  <div class="compat-section" id="compat-section">
+    <p class="compat-title">◆ التوافق والتواصل ◆</p>
+    <p class="compat-text" id="compat-text">—</p>
+  </div>
+  
+  <button class="retry-btn" onclick="restart()">إعادة الاختبار</button>
+
+  <p class="disclaimer">
+    * هذه النتائج استرشادية وليست تشخيصاً طبياً. التنوع في الميول طبيعي. تذكر دائماً أن الموافقة الواعية (Consent) والثقة هما أساس أي علاقة صحية.
+  </p>
+
+  <div class="copyright-footer">ALSHAMI © 2026</div>
+</section>
+
+<script>
+const questions = [
+  { id: 1, category: "السلطة والسيطرة", text: "عندما تكون في علاقة حميمة، كيف تشعر حين تتخذ القرارات وتقود الموقف؟", type: "scale", trait: "dominant", labels: ["مزعج تماماً", "محايد", "ممتع جداً"] },
+  { id: 2, category: "الاستسلام والثقة", text: "فكرة إسناد السيطرة الكاملة لشريكك في لحظة حميمة... كيف تشعر حيالها؟", type: "scale", trait: "submissive", labels: ["مرعبة", "محايدة", "مثيرة جداً"] },
+  { id: 3, category: "الإحساس الجسدي", text: "هل تشعر بفضول حين يُذكر موضوع الإحساس الحاد أو الألم الخفيف كجزء من التجربة؟", type: "choice", trait: "sadist_masochist", options: [
+      { text: "لا، هذا بعيد عن اهتمامي", value: 1, icon: "✕" },
+      { text: "فضول خفيف لكن لست متأكداً", value: 2, icon: "؟" },
+      { text: "نعم، كمُعطي للإحساس", value: 4, icon: "⇡", trait: "sadist" },
+      { text: "نعم، كمُتلقي للإحساس", value: 4, icon: "⇣", trait: "masochist" }
+    ]},
+  { id: 4, category: "الأوامر والامتثال", text: "في سياق حميم وبالموافقة الكاملة، ما مدى راحتك مع إعطاء الأوامر أو تلقّيها؟", type: "scale", trait: "dominant", labels: ["أتلقى بسعادة", "سيّان", "أُعطي بسعادة"] },
+  { id: 5, category: "الطقوس والبنية", text: "هل تشعر براحة وإثارة حين يكون للعلاقة قواعد وأدوار متفق عليها مسبقاً؟", type: "scale", trait: "structured", labels: ["مقيّد ومزعج", "لا يهمني", "ممتع ومثير"] },
+  { id: 6, category: "القيود والتحرر", text: "فكرة الشعور بالتقييد الجسدي (مع الأمان التام والموافقة)... أين تقع في مشاعرك؟", type: "choice", trait: "sadist_masochist", options: [
+      { text: "لا، ليست لي", value: 1, icon: "✕" },
+      { text: "ربما في ظروف معينة", value: 2, icon: "≈" },
+      { text: "مثير كمُقيِّد للآخر", value: 4, icon: "⛓", trait: "sadist" },
+      { text: "مثير كمُقيَّد من الآخر", value: 4, icon: "🔒", trait: "masochist" }
+    ]},
+  { id: 7, category: "الاهتمام والرعاية", text: "ما مدى استمتاعك بدور الراعي الذي يُعتنى به الطرف الآخر ويُهتم بتفاصيله؟", type: "scale", trait: "caregiver", labels: ["لا أحبه", "محايد", "أعشقه"] },
+  { id: 8, category: "الطاعة والثقة", text: "فكرة إعطاء ثقتك الكاملة لشخص يتخذ القرارات نيابةً عنك...", type: "scale", trait: "submissive", labels: ["مقلق جداً", "محايد", "مريح ومثير"] },
+  { id: 9, category: "الهيمنة النفسية", text: "الكلمات والحضور يمكنها تغيير توازن القوى دون فعل جسدي. هذا المفهوم:", type: "choice", trait: "dominant_submissive", options: [
+      { text: "لا أفهم جاذبيته", value: 1, icon: "ـ" },
+      { text: "مثير للاهتمام نظرياً", value: 2, icon: "○" },
+      { text: "أريد أن أكون المُهيمن", value: 4, icon: "▲", trait: "dominant" },
+      { text: "أريد أن أخضع له", value: 4, icon: "▼", trait: "submissive" }
+    ]},
+  { id: 10, category: "الإثارة والمخاطرة", text: "الإثارة التي تأتي من الحافة النفسية والشعور بالمخاطرة (الآمنة)، كيف تصفها؟", type: "scale", trait: "risk_aware", labels: ["مزعج", "محايد", "مثير عميقاً"] },
+  { id: 11, category: "الأدوار والتمثيل", text: "ما مدى استمتاعك بتبنّي شخصية أو دور معين خلال لحظات حميمة؟", type: "scale", trait: "roleplay", labels: ["لا أرتاح له", "محايد", "أستمتع جداً"] },
+  { id: 12, category: "التركيز والتأمل", text: "الوصول لحالة تأملية عميقة عبر التجربة الحميمة، هل هذا يعني لك شيئاً؟", type: "scale", trait: "submissive", labels: ["لا يعنيني", "مثير للفضول", "يجذبني عميقاً"] },
+  { id: 13, category: "الحماية والملكية", text: "الشعور بأنك تحمي شريكك كما تهتم بشيء ثمين...", type: "scale", trait: "caregiver", labels: ["يثقلني", "محايد", "يُشعرني بالاكتمال"] },
+  { id: 14, category: "التواصل والاتفاق", text: "ما مدى اهتمامك بمناقشة الحدود والقواعد بوضوح قبل أي تجربة؟", type: "scale", trait: "structured", labels: ["يُفسد العفوية", "مفيد", "ضروري جداً"] },
+  { id: 15, category: "القوة والضعف", text: "مشاركة هشاشتك وضعفك مع شخص تثق به كاملاً... كيف يبدو هذا؟", type: "scale", trait: "submissive", labels: ["مخيف", "محايد", "جميل ومحرر"] },
+  { id: 16, category: "التأثير والأثر", text: "مدى رغبتك في أن تترك أثراً عميقاً (عاطفياً أو جسدياً) في تجربة شريكك؟", type: "scale", trait: "dominant", labels: ["لا يهمني", "قليلاً", "يُحفزني بشدة"] },
+  { id: 17, category: "الشخصية والقيادة", text: "في علاقاتك عموماً، كيف تصف دورك الطبيعي؟", type: "choice", trait: "dominant_submissive", options: [
+      { text: "أميل دائماً للقيادة", value: 5, icon: "◆", trait: "dominant" },
+      { text: "أميل للقيادة مع توازن", value: 3, icon: "◇", trait: "dominant" },
+      { text: "أميل للاتباع بوعي", value: 3, icon: "◈", trait: "submissive" },
+      { text: "أفضل الاتكاء التام", value: 5, icon: "◉", trait: "submissive" }
+    ]},
+  { id: 18, category: "التعبير الإبداعي", text: "اللحظات الحميمة كفن — طقوس، جماليات، رمزية — هذا البُعد:", type: "scale", trait: "roleplay", labels: ["لا يعنيني", "مثير", "يُثريني عميقاً"] },
+  { id: 19, category: "الحدود والسلامة", text: "مفهوم 'كلمة الأمان' وبروتوكولات الحماية الواضحة يُشعرك بـ:", type: "choice", trait: "structured", options: [
+      { text: "تُفسد العفوية", value: 1, icon: "✕" },
+      { text: "أفهمها نظرياً", value: 2, icon: "≈" },
+      { text: "مريحة وجزء من التجربة", value: 4, icon: "✓" },
+      { text: "جوهرية لا غنى عنها", value: 5, icon: "★" }
+    ]},
+  { id: 20, category: "العمق العاطفي", text: "كيف تصف الجانب العاطفي في التجارب الحميمة المكثّفة بالنسبة لك؟", type: "scale", trait: "caregiver", labels: ["أتجنبه", "أقبله", "هو الأساس"] },
+  { id: 21, category: "الطبيعة والاستجابة", text: "أيّ من هذه الجمل تصفك بشكل أدق في أوقات الانفتاح العاطفي؟", type: "choice", trait: "dominant_submissive", options: [
+      { text: "أصبح أكثر سيطرة", value: 4, icon: "▲", trait: "dominant" },
+      { text: "أصبح أكثر انتباهاً ورعاية", value: 3, icon: "♥", trait: "caregiver" },
+      { text: "أصبح أكثر ليونة وانفتاحاً", value: 4, icon: "▼", trait: "submissive" },
+      { text: "يختلف الأمر حسب اللحظة", value: 2, icon: "≎", trait: "switch" }
+    ]},
+  { id: 22, category: "الهوية والانتماء", text: "أيّ وصف يُلامس هويتك بشكل أقرب ما يكون؟", type: "choice", trait: "dominant_submissive", options: [
+      { text: "القيادة والسيطرة", value: 5, icon: "♚", trait: "dominant" },
+      { text: "العناية والرعاية", value: 5, icon: "🛡", trait: "caregiver" },
+      { text: "الاستسلام والثقة", value: 5, icon: "🪶", trait: "submissive" },
+      { text: "المرونة بين الأدوار", value: 5, icon: "⚖", trait: "switch" }
+    ]}
+];
+
+let currentQ = 0;
+let answers = {};
+
+function showScreen(id) {
+  const screens = document.querySelectorAll('.screen');
+  screens.forEach(s => { s.classList.remove('active'); s.style.display = 'none'; });
+  
+  const target = document.getElementById(id);
+  target.style.display = 'flex'; // Changed to flex so margin-top: auto works for footer
+  setTimeout(() => target.classList.add('active'), 50);
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function startQuiz() { currentQ = 0; answers = {}; showScreen('quiz'); renderQuestion(); }
+function restart() { startQuiz(); }
+
+function renderQuestion() {
+  const q = questions[currentQ];
+  const area = document.getElementById('question-area');
+  const total = questions.length;
+
+  document.getElementById('prog-text').textContent = Math.round((currentQ / total) * 100) + '%';
+  document.getElementById('progress-fill').style.width = ((currentQ / total) * 100) + '%';
+  document.getElementById('q-counter').textContent = (currentQ + 1) + ' / ' + total;
+
+  area.innerHTML = ''; // Clear for animation
+  
+  setTimeout(() => {
+    let html = `<div class="q-animate">`;
+    html += `<div class="question-category">${q.category}</div>`;
+    html += `<h2 class="question-text">${q.text}</h2>`;
+
+    if (q.type === 'scale') {
+      const sel = answers[q.id]?.value;
+      html += `<div class="scale-wrap">
+        <div class="scale-labels"><span>${q.labels[0]}</span><span>${q.labels[1]}</span><span>${q.labels[2]}</span></div>
+        <div class="scale-track">`;
+      for (let i = 1; i <= 5; i++) {
+        html += `<button class="scale-dot ${sel === i ? 'active' : ''}" onclick="selectScale(${q.id}, ${i}, '${q.trait}')">${i}</button>`;
+      }
+      html += `</div></div>`;
+    } else {
+      html += `<div class="answers-grid">`;
+      q.options.forEach((opt, idx) => {
+        const isSel = answers[q.id]?.optIdx === idx;
+        html += `<button class="answer-btn ${isSel ? 'selected' : ''}" onclick="selectChoice(${q.id}, ${idx}, ${opt.value}, '${opt.trait || q.trait}')">
+          <div class="answer-icon">${opt.icon}</div>
+          <div>${opt.text}</div>
+        </button>`;
+      });
+      html += `</div>`;
+    }
+
+    const hasAns = answers[q.id] !== undefined;
+    const isLast = currentQ === total - 1;
+    
+    html += `<div class="quiz-nav">`;
+    html += `<button class="nav-btn nav-next ${hasAns ? 'ready' : ''}" id="next-btn" onclick="${isLast ? 'showResults()' : 'nextQ()'}" ${hasAns ? '' : 'disabled'}>
+      ${isLast ? 'النتيجة النهائية ✦' : 'التالي ←'}</button>`;
+      
+    if (currentQ > 0) html += `<button class="nav-btn nav-prev" onclick="prevQ()">→ السابق</button>`;
+    html += `</div></div>`;
+
+    area.innerHTML = html;
+  }, 50);
+}
+
+function selectScale(qId, val, trait) { answers[qId] = { value: val, trait, raw: val }; renderQuestion(); }
+function selectChoice(qId, optIdx, val, trait) { answers[qId] = { value: val, trait, optIdx, raw: val }; renderQuestion(); }
+function nextQ() { if (currentQ < questions.length - 1) { currentQ++; renderQuestion(); } }
+function prevQ() { if (currentQ > 0) { currentQ--; renderQuestion(); } }
+
+function showResults() {
+  const scores = { dominant: 0, submissive: 0, sadist: 0, masochist: 0, caregiver: 0, structured: 0, roleplay: 0, switch: 0, risk_aware: 0 };
+  const counts = { ...scores };
+
+  Object.values(answers).forEach(a => {
+    const t = a.trait;
+    if (t === 'sadist_masochist' || t === 'dominant_submissive') return;
+    if (scores[t] !== undefined) { scores[t] += a.raw; counts[t]++; }
+  });
+
+  const norm = {};
+  const maxScale = { dominant: 33, submissive: 38, sadist: 8, masochist: 8, caregiver: 23, structured: 15, roleplay: 10, switch: 7, risk_aware: 5 };
+  Object.keys(scores).forEach(k => {
+    const max = maxScale[k] || 5;
+    norm[k] = Math.min(100, Math.round((scores[k] / max) * 100));
+    if (!counts[k]) norm[k] = 0;
+  });
+
+  const types = {
+    dominant: { name: "السيّد / المهيمن", desc: "تجد قوتك في القيادة والتوجيه. تمتلك حضوراً يُشعر الآخرين بالأمان والوضوح. السيطرة بالنسبة لك مسؤولية وشكل من أشكال العطاء." },
+    submissive: { name: "المُستسلِم / الواثق", desc: "قوتك تكمن في ثقتك العميقة. الاستسلام الواعي المبني على الاختيار ليس ضعفاً، بل هو شكل راقٍ من أشكال الشجاعة والانفتاح العاطفي." },
+    sadist: { name: "الموجِّه الحسّي", desc: "تجد متعتك في رسم تجربة الآخر بعناية. تتحكم بالإحساس كفنّان يُحرك أوتار التجربة، والموافقة هي إطارك الذهبي." },
+    masochist: { name: "المُتلقّي الحسّي", desc: "قدرتك على استيعاب التجربة الحسية بعمق تجعلك مصدراً لاتصال حميم نادر. الإحساس الشديد يُحوّل لديك لنافذة للوعي والحضور." },
+    caregiver: { name: "الراعي / الحامي", desc: "طبيعتك الرعائية هي قوتك الكبرى. تجد معناك في حماية الآخر، رعايته، وخلق مساحة آمنة تماماً له." },
+    switch: { name: "المتحوّل / الديناميكي", desc: "تمتلك قدرة نادرة على القراءة السياقية والتكيّف. لا تُقيّدك تسمية واحدة، وهذه المرونة هي ثروة حقيقية في علاقاتك." }
+  };
+
+  const dominant = Object.entries(norm).sort((a, b) => b[1] - a[1])[0][0];
+  const domType = types[dominant] || types.switch;
+
+  document.getElementById('dom-name').textContent = domType.name;
+  document.getElementById('dom-desc').textContent = domType.desc;
+
+  const traitDefs = [
+    { key: 'dominant', label: 'الهيمنة والقيادة', color: '#D4AF37' },
+    { key: 'submissive', label: 'الاستسلام والثقة', color: '#C0415A' },
+    { key: 'caregiver', label: 'الرعاية والحماية', color: '#7BAE7F' },
+    { key: 'sadist', label: 'التوجيه الحسّي', color: '#E07B5A' },
+    { key: 'masochist', label: 'التلقّي الحسّي', color: '#9B72AA' },
+    { key: 'structured', label: 'البنية والوضوح', color: '#5A8FC0' }
+  ];
+
+  const grid = document.getElementById('traits-grid');
+  grid.innerHTML = traitDefs.map(t => {
+    const pct = norm[t.key] || 0;
+    return `<div class="trait-card" style="--color:${t.color}">
+      <div class="trait-header">
+        <span class="trait-name">${t.label}</span>
+        <span class="trait-percent" style="color:${t.color}">${pct}%</span>
+      </div>
+      <div class="trait-bar-wrap"><div class="trait-bar-fill" style="width:0%;background:${t.color};box-shadow:0 0 10px ${t.color}" data-target="${pct}"></div></div>
+    </div>`;
+  }).join('');
+
+  const compatMap = {
+    dominant: "شريكك المثالي يرتاح للاتكاء والثقة. التواصل الصريح حول الحدود والرغبات هو مفتاح علاقة ثرية.",
+    submissive: "تزدهر مع شريك يمتلك الوعي والمسؤولية والصبر. الثقة تُبنى تدريجياً، لا تتسرع فيها.",
+    caregiver: "تتوافق مع من يقدّر الرعاية ويشعر بالراحة في الاتكاء. احرص على أن تتلقى الاهتمام أيضاً.",
+    sadist: "الموافقة الصريحة والثقة المتبادلة هما أساس كل تجربة صحية. تواصلك الجيد هو سر نجاحك.",
+    masochist: "اختر شريكاً يتعامل مع مسؤوليته بجدية تامة. كلمة الأمان ليست اختيارية بل ضرورة مطلقة.",
+    switch: "مرونتك تتيح لك التواصل مع أنماط متعددة. الوضوح حول دورك في كل موقف يمنع أي التباس."
+  };
+  document.getElementById('compat-text').textContent = compatMap[dominant] || compatMap.switch;
+
+  showScreen('results');
+
+  setTimeout(() => {
+    document.querySelectorAll('.trait-bar-fill').forEach(bar => {
+      bar.style.width = bar.dataset.target + '%';
+    });
+  }, 400);
+}
+
+// Init
+showScreen('intro');
+</script>
+</body>
+</html>
