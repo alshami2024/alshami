@@ -66,5 +66,75 @@
       }
     ],
     "tabSwitchCount": 1
+  },
+  {
+    "examTitle": "الفلسفة",
+    "studentName": "عبدالرقيب الشامي",
+    "deviceId": "DEV-M2QS9A7DB-mu1jrqyu",
+    "submissionDate": "2026-12-03T13:09:45.336Z",
+    "mcqScore": {
+      "correct": 3,
+      "total": 5
+    },
+    "essayScore": {
+      "totalScore": 5,
+      "totalMax": 10
+    },
+    "answers": [
+      {
+        "question": "طابق بين الفلاسفة وأفكارهم.",
+        "type": "matching",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "سقراط ← المنطق | أفلاطون ← الكهف | أرسطو ← الجدل | هيجل ← التاريخ",
+        "correctAnswer": "سقراط ← الجدل | أفلاطون ← الكهف | أرسطو ← المنطق | هيجل ← التاريخ"
+      },
+      {
+        "question": "كيف يؤثر الفلاسفة على المجتمع؟",
+        "type": "essay",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 10,
+        "answer": "بالإقناع عن طريق الدلالات العقلية والدراسات التجريبية",
+        "essayScore": 5,
+        "aiGradeSuggestion": "تصحيح تلقائي أولي: 5/10"
+      },
+      {
+        "question": "ما هو هدف الفلسفة؟",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "البحث عن الحقيقة"
+      },
+      {
+        "question": "الفلسفة تعنى دراسة الوجود والمعرفة.",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "صح"
+      },
+      {
+        "question": "رتب تطور الفلسفة الغربية.",
+        "type": "ordering",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "1. الفلسفة اليونانية القديمة | 2. الفلسفة الوسيطة | 3. عصر النهضة | 4. الفلسفة الحديثة",
+        "correctAnswer": "1. الفلسفة اليونانية القديمة | 2. الفلسفة الوسيطة | 3. عصر النهضة | 4. الفلسفة الحديثة"
+      },
+      {
+        "question": "طابق بين الفلاسفة وفترات حياتهم.",
+        "type": "connection",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "ديكارت ← القرن السابع عشر | كانط ← القرن التاسع عشر | نيتشه ← القرن العشرين | سارتر ← القرن الثامن عشر",
+        "correctAnswer": "ديكارت ← القرن السابع عشر | كانط ← القرن الثامن عشر | نيتشه ← القرن التاسع عشر | سارتر ← القرن العشرين"
+      }
+    ],
+    "tabSwitchCount": 1
   }
 ]
