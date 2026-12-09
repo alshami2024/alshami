@@ -2374,5 +2374,105 @@
       }
     ],
     "tabSwitchCount": 0
+  },
+  {
+    "examTitle": "التوحيد (1)",
+    "studentName": "هناء علي ناجي ياسين",
+    "deviceId": "DEV-37CJJR3NH-mx26cv14",
+    "submissionDate": "2026-12-09T17:48:04.143Z",
+    "mcqScore": {
+      "correct": 7,
+      "total": 10
+    },
+    "essayScore": {
+      "totalScore": 0,
+      "totalMax": 0
+    },
+    "answers": [
+      {
+        "question": "في ضوء النص، أي الحالات الآتية تعبّر عن الأثر الحقيقي للإيمان بالمعاد؟",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "إنسان يستحضر لقاء الله فيلتزم بالاستقامة في أقواله وأعماله"
+      },
+      {
+        "question": "كلما رسخت حقيقة المعاد في قلب الإنسان، عظمت معرفته بالله وانعكس ذلك على استقامة سلوكه.",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "صح"
+      },
+      {
+        "question": "تتجلى الخشية الناشئة عن معرفة عظمة الله في إصلاح ظاهر الإنسان قبل إصلاح باطنه.",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "خطأ"
+      },
+      {
+        "question": "ما العلاقة بين معرفة الله من خلال نعمه وتحقيق الشكر؟",
+        "type": "mcq",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "تحقيق الشكر يقتصر على إدراك النعم الظاهرة",
+        "correctAnswer": "معرفة النعم والوعي بفضل المنعم أساس لتحقيق الشكر"
+      },
+      {
+        "question": "أي مما يأتي يعبّر عن طبيعة معرفة الله كما بيّنها الوحي؟",
+        "type": "mcq",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "معرفة عقلية تنحصر في التأمل في نظام الكون",
+        "correctAnswer": "معرفة حية تتجلى آثارها في الشعور والعمل والسلوك"
+      },
+      {
+        "question": "ما الأثر الذي يميز الخشية الناشئة عن معرفة عظمة الله؟",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "الخضوع عن علم وتهذيب النفس وإيقاظ الضمير"
+      },
+      {
+        "question": "تندرج نعمتا الإيمان والعقل ضمن النعم الباطنة التي يُستدل بها على معرفة الله.",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "صح"
+      },
+      {
+        "question": "جميع الآتي من الدلالات المستفادة من تأمل نعم الله، عدا:",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "نعمة العقل تدل على استغناء الإنسان عن الله"
+      },
+      {
+        "question": "يمثل اتساق الكون وفق نظام بالغ الدقة أحد مجالات التأمل المؤدية إلى معرفة عظمة الله.",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "صح"
+      },
+      {
+        "question": "يستقيم شكر الله على نعمه دون وعي الإنسان بفضل المنعم.",
+        "type": "tf",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "صح",
+        "correctAnswer": "خطأ"
+      }
+    ],
+    "tabSwitchCount": 0
   }
 ]
