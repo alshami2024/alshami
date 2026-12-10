@@ -17011,5 +17011,190 @@
       }
     ],
     "tabSwitchCount": 0
+  },
+  {
+    "examTitle": "الاختبار التجريبي الصف الثاني عشر",
+    "studentName": "عبدالرقيب الشامي",
+    "deviceId": "DEV-NJPL9YU75-mk2fbq1g",
+    "submissionDate": "2026-12-10T09:19:27.285Z",
+    "mcqScore": {
+      "correct": 40,
+      "total": 42
+    },
+    "essayScore": {
+      "totalScore": 0,
+      "totalMax": 0
+    },
+    "answers": [
+      {
+        "question": "<span style=\"font-family: &quot;mohammad bold art 1&quot;, sans-serif;\">قال تعالى:&nbsp;</span><span style=\"font-family: ATRADBDO, sans-serif;\">{</span>وَيَوْمَ نَحْشُرُهُمْ جَمِيعاً ثُمَّ نَقُولُ لِلَّذِينَ أَشْرَكُواْ مَكَانَكُمْ أَنتُمْ وَشُرَكَآؤُكُمْ فَزَيَّلْنَا بَيْنَهُمْ وَقَالَ شُرَكَآؤُهُم مَّا كُنتُمْ إِيَّانَا تَعْبُدُونَ<span style=\"font-family: ATRADBDO, sans-serif;\">}</span> [يونس:28]. اشتملت الآية على اسم فعل، هو:",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "مكانكم"
+      },
+      {
+        "question": "نوع اسم الفعل في الآية السابقة:",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "اسم فعل أمر منقول"
+      },
+      {
+        "question": "<span style=\"font-family: ATRADBDO, sans-serif;\">{</span>خُذْ مِنْ أَمْوَالِهِمْ صَدَقَةً تُطَهِّرُهُمْ وَتُزَكِّيهِم بِهَا وَصَلِّ عَلَيْهِمْ إِنَّ صَلاَتَكَ سَكَنٌ لَّهُمْ<span style=\"font-family: ATRADBDO, sans-serif;\">}. نوع النعت في هذه الآية:</span>",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "نعت جملة فعلية"
+      },
+      {
+        "question": "(أعجبني الكتاب ........). بدل الاشتمال المناسب للجملة السابقة هو:<div><br></div>",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "فوائده"
+      },
+      {
+        "question": "واهاً لسلمى ثم واهاً واهاً ... هي المنى لو أننا نلناها. كلمة (واهاً).&nbsp;",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "اسم فعل مضارع"
+      },
+      {
+        "question": "(ما أجمل الإحسان إلى الناس). إعراب كلمة (الإحسان):",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "مفعول به منصوب"
+      },
+      {
+        "question": "<span style=\"font-family: &quot;mohammad bold art 1&quot;, sans-serif;\">قال تعالى: </span><span style=\"font-family: ATRADBDO, sans-serif;\">{</span>فَسَجَدَ الْمَلآئِكَةُ كُلُّهُمْ أَجْمَعُونَ<span style=\"font-family: ATRADBDO, sans-serif;\">}. كلمة (أجمعون):</span>",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "توكيد معنوي"
+      },
+      {
+        "question": "(لا تأكل المواد الغذائية المنتهية صلاحيتها) . اشتملت الجملة على نعت، نوعه:",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "سببي"
+      },
+      {
+        "question": "(زرعت الدولة شجراتٍ كثيرة). الضبط الصحيح لكلمة (كثيرة) هو:",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "كثيرةً"
+      },
+      {
+        "question": "الجملة التي اشتملت على بدل مطابق هي:",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "هذا الطالبُ مجتهدٌ"
+      },
+      {
+        "question": "الجملة التي اشتملت على صيغة تعجب صحيحة هي:",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "ما أشد سواد الغراب"
+      },
+      {
+        "question": "قال الفرزدق:&nbsp;<div>إِنَّ الَّذي سَمَكَ السَماءَ بَنى لَنا...&nbsp; بَيتاً دَعائِمُهُ أَعَزُّ وَأَطوَلُ.</div><div>نوع النعت في البيت السابق:</div>",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "نعت جملة اسمية"
+      },
+      {
+        "question": "(كرم المدير الطالبين كلاهما). الجملة السابقة صحيحة.&nbsp;",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "خطأ"
+      },
+      {
+        "question": "(لعل علماء الأمة المخلصون يصلحون ما أفسد الناس). لايوجد في الجملة السابقة خطأ نحوي.&nbsp;",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "خطأ"
+      },
+      {
+        "question": "أسافر محمد أم بقي؟. حرف العطف في الجملة السابقة مناسب.&nbsp;",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "صح"
+      },
+      {
+        "question": "(حضر المعلم فالطالب). حرف العطف في هذه الجملة يفيد التراخي.&nbsp;\n             ",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "خطأ"
+      },
+      {
+        "question": "(أعظم بما حققه المسلمون في عصور ازدهارهم). فاعل (أفعل التعجب) في الجملة السابقة هو الاسم الموصول (ما).&nbsp;",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "صح"
+      },
+      {
+        "question": "قال تعالى: <span style=\"font-family: ATRADBDO, sans-serif;\">{</span>قَالُوا لَبِثْنَا يَوْماً أَوْ بَعْضَ يَوْمٍ فَاسْأَلْ الْعَادِّينَ<span style=\"font-family: ATRADBDO, sans-serif;\">}. معنى حرف العطف (أو) في الآية الشك.&nbsp;</span>",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "صح"
+      },
+      {
+        "question": "",
+        "type": "mcq",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "لم تتم الإجابة"
+      },
+      {
+        "question": "قال تعالى: <span style=\"font-family: ATRADBDO, sans-serif;\">{</span>كَلَّا إِذَا دُكَّتِ الْأَرْضُ دَكّاً دَكّاً<span style=\"font-family: ATRADBDO, sans-serif;\">}. التوكيد في هذه الآية معنوي.&nbsp;</span>",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "خطأ"
+      },
+      {
+        "question": "قال تعالى: <span style=\"font-family: ATRADBDO, sans-serif;\">{هَيْهَاتَ هَيْهَاتَ لِمَا تُوعَدُونَ}. اسم الفعل في هذه الآية مرتجل.&nbsp;</span>",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "صح"
+      }
+    ],
+    "tabSwitchCount": 0
   }
 ]
