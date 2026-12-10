@@ -2670,5 +2670,108 @@
       }
     ],
     "tabSwitchCount": 0
+  },
+  {
+    "examTitle": "التوحيد (1)",
+    "studentName": "بسملة محمد حمود",
+    "deviceId": "DEV-2GV4DESH3-mwcel1f0",
+    "submissionDate": "2026-12-10T17:06:10.995Z",
+    "mcqScore": {
+      "correct": 4,
+      "total": 10
+    },
+    "essayScore": {
+      "totalScore": 0,
+      "totalMax": 0
+    },
+    "answers": [
+      {
+        "question": "ما العلاقة بين معرفة الله من خلال نعمه وتحقيق الشكر؟",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "معرفة النعم والوعي بفضل المنعم أساس لتحقيق الشكر"
+      },
+      {
+        "question": "أي مما يأتي يعبّر عن طبيعة معرفة الله كما بيّنها الوحي؟",
+        "type": "mcq",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "معرفة فكرية تقتصر على إدراك الصفات الإلهية",
+        "correctAnswer": "معرفة حية تتجلى آثارها في الشعور والعمل والسلوك"
+      },
+      {
+        "question": "يستقيم شكر الله على نعمه دون وعي الإنسان بفضل المنعم.",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "خطأ"
+      },
+      {
+        "question": "يمثل اتساق الكون وفق نظام بالغ الدقة أحد مجالات التأمل المؤدية إلى معرفة عظمة الله.",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "صح"
+      },
+      {
+        "question": "في ضوء النص، أي الحالات الآتية تعبّر عن الأثر الحقيقي للإيمان بالمعاد؟",
+        "type": "mcq",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "إنسان يعتقد بالمعاد دون أن يربط اعتقاده بأعماله",
+        "correctAnswer": "إنسان يستحضر لقاء الله فيلتزم بالاستقامة في أقواله وأعماله"
+      },
+      {
+        "question": "كلما رسخت حقيقة المعاد في قلب الإنسان، عظمت معرفته بالله وانعكس ذلك على استقامة سلوكه.",
+        "type": "tf",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "خطأ",
+        "correctAnswer": "صح"
+      },
+      {
+        "question": "جميع الآتي من الدلالات المستفادة من تأمل نعم الله، عدا:",
+        "type": "mcq",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "نعمة الخلق تدل على قدرة الله",
+        "correctAnswer": "نعمة العقل تدل على استغناء الإنسان عن الله"
+      },
+      {
+        "question": "تتجلى الخشية الناشئة عن معرفة عظمة الله في إصلاح ظاهر الإنسان قبل إصلاح باطنه.",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "خطأ"
+      },
+      {
+        "question": "تندرج نعمتا الإيمان والعقل ضمن النعم الباطنة التي يُستدل بها على معرفة الله.",
+        "type": "tf",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "خطأ",
+        "correctAnswer": "صح"
+      },
+      {
+        "question": "ما الأثر الذي يميز الخشية الناشئة عن معرفة عظمة الله؟",
+        "type": "mcq",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "إصلاح الظاهر بمعزل عن إصلاح الباطن",
+        "correctAnswer": "الخضوع عن علم وتهذيب النفس وإيقاظ الضمير"
+      }
+    ],
+    "tabSwitchCount": 0
   }
 ]
