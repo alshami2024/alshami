@@ -797,5 +797,206 @@
       }
     ],
     "tabSwitchCount": 0
+  },
+  {
+    "examTitle": "اختبار التوحيد (1) ",
+    "studentName": "انتصار مصلح قايد المحقني",
+    "deviceId": "DEV-VWJMJSPYO-mwc6wz0c",
+    "submissionDate": "2026-12-12T16:13:28.134Z",
+    "mcqScore": {
+      "correct": 6,
+      "total": 10
+    },
+    "essayScore": {
+      "totalScore": 0,
+      "totalMax": 0
+    },
+    "answers": [
+      {
+        "question": "يُعد اختلاف العقلاء في معرفة الله دليلًا مؤيدًا للقول بأن معرفته من العلوم الضرورية البديهية.",
+        "type": "tf",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "صح",
+        "correctAnswer": "خطأ",
+        "awardedScore": 0,
+        "reasoning": {
+          "answerCorrect": false,
+          "reasonCorrect": false,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن المعرفة الضرورية تتحقق بترتيب المقدمات والاستدلال على النتائج",
+          "correctAnswer": "لأن العلم الضروري لا يحتاج إلى استدلال، ووقوع الاختلاف في معرفة الله ينقض دعوى بداهتها",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "التعمق في دقائق مسائل علم التوحيد والقدرة على مجادلة المخالفين واجب عيني على كل مكلف.",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "خطأ",
+        "awardedScore": 1,
+        "reasoning": {
+          "answerCorrect": true,
+          "reasonCorrect": true,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن النص يميز بين الاعتقاد الإجمالي الصحيح الواجب على كل مكلف والتخصص في دقائق المسائل الواجب على الكفاية",
+          "correctAnswer": "لأن النص يميز بين الاعتقاد الإجمالي الصحيح الواجب على كل مكلف والتخصص في دقائق المسائل الواجب على الكفاية",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "أي المواقف الآتية يعبر عن الأثر السلوكي للإيمان بالمعاد؟",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "استحضار المسؤولية عن الأعمال والاستعداد للقاء الله",
+        "awardedScore": 1,
+        "reasoning": {
+          "answerCorrect": true,
+          "reasonCorrect": true,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن اليقين بلقاء الله والحساب يحول الاعتقاد إلى التزام سلوكي دائم",
+          "correctAnswer": "لأن اليقين بلقاء الله والحساب يحول الاعتقاد إلى التزام سلوكي دائم",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "إذا ثبت أن العالم حادث وأن كل حادث يحتاج إلى محدث، فما النتيجة التي ينتهي إليها دليل الحدوث؟",
+        "type": "mcq",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "أن المحدث حادث يحتاج إلى محدث آخر",
+        "correctAnswer": "أن للعالم محدثًا قديمًا غير محتاج إلى محدث",
+        "awardedScore": 0,
+        "reasoning": {
+          "answerCorrect": false,
+          "reasonCorrect": false,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن القدم والحدوث صفتان يمكن اجتماعهما في العالم المخلوق",
+          "correctAnswer": "لأن الحدوث يقتضي الاحتياج إلى محدث، وامتناع تسلسل العلل يقتضي الانتهاء إلى مبدأ أول غير حادث",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "إذا كانت مقدمات الاستدلال يقينية، ولكن النتيجة المستخلصة منها خاطئة، فما التفسير الذي يتفق مع شروط تحقق العلم؟",
+        "type": "mcq",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "أن العلم النظري يتحقق بمجرد معرفة المقدمات",
+        "correctAnswer": "أن الخلل وقع في ترتيب المقدمات أو إدراك لزوم النتيجة",
+        "awardedScore": 0,
+        "reasoning": {
+          "answerCorrect": false,
+          "reasonCorrect": false,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن وقوع الخطأ في بعض الاستدلالات ينفي إمكان الوصول إلى اليقين",
+          "correctAnswer": "لأن صحة المقدمات لا تكفي دون صحة ترتيبها وإدراك لزوم النتيجة عنها",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "إذا تعارض ظاهر نص منقول مع دليل عقلي قطعي، فما المنهج الذي ينبغي اتباعه وفق القاعدة المقررة؟",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "تأويل ظاهر النقل بما يتفق مع الدليل العقلي القطعي",
+        "awardedScore": 1,
+        "reasoning": {
+          "answerCorrect": true,
+          "reasonCorrect": true,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن العقل أصل في إثبات صدق النقل، وإبطال حجيته يؤدي إلى إبطال أساس الاحتجاج بالنقل",
+          "correctAnswer": "لأن العقل أصل في إثبات صدق النقل، وإبطال حجيته يؤدي إلى إبطال أساس الاحتجاج بالنقل",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "ما الموقف الذي يتفق مع مذهب المعتزلة في تفسير العلاقة بين النظر العقلي والعلم؟",
+        "type": "mcq",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "انتقال العقل من القوة إلى الفعل يكون باستنارته بالعقل الفعال",
+        "correctAnswer": "النظر العقلي المستوفي لشروطه يؤدي إلى العلم القطعي",
+        "awardedScore": 0,
+        "reasoning": {
+          "answerCorrect": false,
+          "reasonCorrect": true,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن ترتيب المقدمات العقلية ترتيبًا صحيحًا وإدراك لوازمها يؤديان إلى اليقين",
+          "correctAnswer": "لأن ترتيب المقدمات العقلية ترتيبًا صحيحًا وإدراك لوازمها يؤديان إلى اليقين",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "يقود تدبر نعم الله والتأمل في عظمته إلى معرفة تتجاوز الإدراك الذهني لتظهر آثارها في الشكر والخشية والسلوك.",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "صح",
+        "awardedScore": 1,
+        "reasoning": {
+          "answerCorrect": true,
+          "reasonCorrect": true,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن إدراك فضل المنعم يؤسس للشكر، ومعرفة عظمته تورث الخشية القائمة على العلم وتهذيب النفس",
+          "correctAnswer": "لأن إدراك فضل المنعم يؤسس للشكر، ومعرفة عظمته تورث الخشية القائمة على العلم وتهذيب النفس",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "يستدل على كون التوحيد والعدل أصل الإسلام باجتماع تقرير الوحدانية والقيام بالقسط قبل تقرير أن الدين عند الله الإسلام.",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "صح",
+        "awardedScore": 1,
+        "reasoning": {
+          "answerCorrect": true,
+          "reasonCorrect": true,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن الآيات جمعت بين نفي الألوهية عن غير الله وإثبات قيامه بالقسط، ثم أكدت أن الدين عند الله الإسلام",
+          "correctAnswer": "لأن الآيات جمعت بين نفي الألوهية عن غير الله وإثبات قيامه بالقسط، ثم أكدت أن الدين عند الله الإسلام",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "تقتضي وحدانية الله تعالى انتفاء الشريك وامتناع التكثر في ذاته، وليست مجرد إثبات الوحدة العددية.",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "صح",
+        "awardedScore": 1,
+        "reasoning": {
+          "answerCorrect": true,
+          "reasonCorrect": true,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن الوحدانية تنفي التكثر والشريك، ولأن التعدد يستلزم التحديد والتمايز والافتقار",
+          "correctAnswer": "لأن الوحدانية تنفي التكثر والشريك، ولأن التعدد يستلزم التحديد والتمايز والافتقار",
+          "mode": "graded"
+        }
+      }
+    ],
+    "tabSwitchCount": 6
   }
 ]
