@@ -4028,5 +4028,210 @@
       }
     ],
     "tabSwitchCount": 0
+  },
+  {
+    "examTitle": "اختبار القانون الدولي الخاص – تنازع القوانين",
+    "studentName": "أمين محمد مسعد",
+    "deviceId": "DEV-CM5BKHHBY-mvjnufqr",
+    "submissionDate": "2026-12-12T05:25:15.580Z",
+    "mcqScore": {
+      "correct": 3,
+      "total": 10
+    },
+    "essayScore": {
+      "totalScore": 0,
+      "totalMax": 0
+    },
+    "answers": [
+      {
+        "question": "يمكن أن تكون المحكمة الوطنية مختصة بنظر نزاع ذي عنصر أجنبي، مع خضوع موضوع النزاع لقانون دولة أخرى.",
+        "type": "tf",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "صح",
+        "correctAnswer": "صح",
+        "awardedScore": 0.25,
+        "reasoning": {
+          "answerCorrect": true,
+          "reasonCorrect": false,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن تعيين القانون الأجنبي المختص يؤدي إلى انتقال الاختصاص القضائي إلى محاكم دولته",
+          "correctAnswer": "لأن الاختصاص القضائي يحدد المحكمة المختصة، بينما يحدد الاختصاص التشريعي القانون الواجب التطبيق",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "أبرم شخصان يحملان الجنسية نفسها ويقيمان في الدولة نفسها عقدًا يتعلق بحق عيني على عقار موجود في دولة أخرى. فما العنصر الذي يضفي على العلاقة صفتها الدولية الخاصة؟",
+        "type": "mcq",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "العنصر الموضوعي المتعلق بموقع العقار",
+        "correctAnswer": "العنصر الموضوعي المتعلق بموقع العقار",
+        "awardedScore": 0.25,
+        "reasoning": {
+          "answerCorrect": true,
+          "reasonCorrect": false,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن الطبيعة التعاقدية للعلاقة تكفي وحدها لإضفاء الصفة الدولية عليها",
+          "correctAnswer": "لأن وجود محل الحق في دولة أخرى يربط العلاقة بأكثر من نظام قانوني",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "قد يُقبل بعض آثار التبني الأجنبي المتعلقة بالحضانة والرعاية، مع استبعاد آثاره المتعلقة بالنسب والإرث لمخالفتها النظام العام الوطني.",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "صح",
+        "awardedScore": 1,
+        "reasoning": {
+          "answerCorrect": true,
+          "reasonCorrect": true,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن مراعاة النظام العام تسمح بالتمييز بين آثار الرعاية المقبولة والآثار النسبية والإرثية المخالفة للمبادئ الأساسية",
+          "correctAnswer": "لأن مراعاة النظام العام تسمح بالتمييز بين آثار الرعاية المقبولة والآثار النسبية والإرثية المخالفة للمبادئ الأساسية",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "أُبرم زواج بين شخصين مختلفي الجنسية في دولة ثالثة. وفق القواعد العامة في التشريعات ذات الطابع اللاتيني والعربي، كيف يُحدد القانون المختص بأهلية الزوجين وشكل الزواج؟",
+        "type": "mcq",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "تخضع الأهلية والشكل لقانون مكان إبرام الزواج",
+        "correctAnswer": "تخضع أهلية كل طرف لقانون جنسيته والشكل لقانون مكان الزواج",
+        "awardedScore": 0,
+        "reasoning": {
+          "answerCorrect": false,
+          "reasonCorrect": false,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن مكان إبرام الزواج يمثل ضابط الإسناد العام لجميع شروط الزواج وآثاره",
+          "correctAnswer": "لأن الأهلية من الشروط الموضوعية المرتبطة بالحالة الشخصية، بينما يتعلق الشكل بإجراءات إبرام العقد",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "توفي شخص أجنبي وترك عقارًا في دولة غير دولة جنسيته. وفق الاتجاه الغالب، ما القانون الذي يحكم إرث هذا العقار؟",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "قانون الدولة التي يقع فيها العقار",
+        "awardedScore": 1,
+        "reasoning": {
+          "answerCorrect": true,
+          "reasonCorrect": true,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن العقار يرتبط بسيادة دولة موقعه وبالقواعد المنظمة للتسجيل والشهر العقاري",
+          "correctAnswer": "لأن العقار يرتبط بسيادة دولة موقعه وبالقواعد المنظمة للتسجيل والشهر العقاري",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "تختلف المعاهدات الدولية عن كتابات الفقه القانوني من حيث تصنيفهما ضمن مصادر القانون الدولي الخاص.",
+        "type": "tf",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "خطأ",
+        "correctAnswer": "صح",
+        "awardedScore": 0,
+        "reasoning": {
+          "answerCorrect": false,
+          "reasonCorrect": true,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن المعاهدات من المصادر الرسمية، بينما يعد الفقه من المصادر التفسيرية التي تحلل القواعد القانونية وتفسرها",
+          "correctAnswer": "لأن المعاهدات من المصادر الرسمية، بينما يعد الفقه من المصادر التفسيرية التي تحلل القواعد القانونية وتفسرها",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "إذا اختلف تحديد القانون الواجب التطبيق على نزاع بحسب اعتباره مسألة إرث أو مسألة ملكية عقارية، فما المشكلة القانونية التي ينبغي للقاضي معالجتها أولًا؟",
+        "type": "mcq",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "مشكلة تكييف العلاقة القانونية",
+        "correctAnswer": "مشكلة تكييف العلاقة القانونية",
+        "awardedScore": 0.25,
+        "reasoning": {
+          "answerCorrect": true,
+          "reasonCorrect": false,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن اختلاف القوانين الموضوعية يستلزم الرجوع إلى قواعد الإسناد الأجنبية أولًا",
+          "correctAnswer": "لأن تحديد الطبيعة القانونية للمسألة يسبق اختيار قاعدة الإسناد التي تحكمها",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "يُعامل التغيير الصوري للجنسية بقصد الإفلات من القانون الواجب التطبيق معاملة التغيير الحقيقي والمستقر في عنصر الإسناد.",
+        "type": "tf",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "صح",
+        "correctAnswer": "خطأ",
+        "awardedScore": 0,
+        "reasoning": {
+          "answerCorrect": false,
+          "reasonCorrect": true,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن التغيير الصوري بقصد التحايل يمثل غشًا نحو القانون، فلا يُعتد به في تحديد القانون المختص",
+          "correctAnswer": "لأن التغيير الصوري بقصد التحايل يمثل غشًا نحو القانون، فلا يُعتد به في تحديد القانون المختص",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "تؤدي قاعدة الإسناد الوظيفة نفسها التي تؤديها القاعدة القانونية المباشرة من حيث تحديد الحقوق والالتزامات الموضوعية للأطراف.",
+        "type": "tf",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "خطأ",
+        "correctAnswer": "خطأ",
+        "awardedScore": 0.25,
+        "reasoning": {
+          "answerCorrect": true,
+          "reasonCorrect": false,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن كلتا القاعدتين تحددان مضمون الحقوق والالتزامات دون الرجوع إلى قانون آخر",
+          "correctAnswer": "لأن القاعدة المباشرة تقدم الحل الموضوعي، بينما تقتصر قاعدة الإسناد على تعيين القانون الذي يقدم هذا الحل",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "أشارت قاعدة الإسناد في قانون القاضي إلى قانون دولة أجنبية، ثم أشارت قاعدة الإسناد في تلك الدولة إلى قانون القاضي نفسه. فما الوصف القانوني لهذه الحالة؟",
+        "type": "mcq",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "الإحالة المتعددة",
+        "correctAnswer": "الإحالة البسيطة",
+        "awardedScore": 0,
+        "reasoning": {
+          "answerCorrect": false,
+          "reasonCorrect": true,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن قاعدة الإسناد الأجنبية تعيد الاختصاص التشريعي إلى القانون الذي أحال إليها",
+          "correctAnswer": "لأن قاعدة الإسناد الأجنبية تعيد الاختصاص التشريعي إلى القانون الذي أحال إليها",
+          "mode": "graded"
+        }
+      }
+    ],
+    "tabSwitchCount": 1
   }
 ]
