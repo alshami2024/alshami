@@ -4044,5 +4044,208 @@
       }
     ],
     "tabSwitchCount": 1
+  },
+  {
+    "examTitle": "اختبار نظرية الدولة  ",
+    "studentName": "محمد عبدالعزيز محسن",
+    "deviceId": "DEV-5OF1ZVDPG-mvs03c7f",
+    "submissionDate": "2026-12-12T18:09:40.715Z",
+    "mcqScore": {
+      "correct": 4.5,
+      "total": 10
+    },
+    "essayScore": {
+      "totalScore": 0,
+      "totalMax": 0
+    },
+    "answers": [
+      {
+        "question": "يمكن الجمع بين الاعتراف بالشخصية القانونية المستقلة للدولة ومحاسبة الحاكم شخصيًا عن مخالفاته لأحكام الشرع أو القانون.",
+        "type": "tf",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "صح",
+        "correctAnswer": "صح",
+        "awardedScore": 0.25,
+        "reasoning": {
+          "answerCorrect": true,
+          "reasonCorrect": false,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن المسؤولية القانونية تنتقل من الحاكم إلى الدولة عند الاعتراف بشخصيتها القانونية",
+          "correctAnswer": "لأن الشخصية القانونية تتعلق باستمرار الكيان العام، بينما تتعلق المسؤولية الشخصية بمحاسبة من يباشر السلطة",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "يؤدي الاحتلال المؤقت لإقليم الدولة بذاته إلى زوال شخصيتها القانونية، ولو استمرت سلطاتها الشرعية في أداء وظائفها واستمر الاعتراف القانوني بها.",
+        "type": "tf",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "صح",
+        "correctAnswer": "خطأ",
+        "awardedScore": 0,
+        "reasoning": {
+          "answerCorrect": false,
+          "reasonCorrect": false,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن استمرار الاعتراف القانوني بالدولة يتوقف على اتساع إقليمها وقدرتها على السيطرة عليه",
+          "correctAnswer": "لأن فقدان السيطرة الفعلية بصورة مؤقتة لا يستلزم انقضاء الدولة مع استمرار سلطاتها الشرعية والاعتراف بها",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "تكفي البيعة الشرعية في الفكر السياسي الزيدي لاستمرار مشروعية ولاية الإمام ولو أخل بعد ذلك بإقامة العدل وصيانة الحقوق.",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "خطأ",
+        "awardedScore": 1,
+        "reasoning": {
+          "answerCorrect": true,
+          "reasonCorrect": true,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن شرعية الولاية تقوم على البيعة والالتزام بالشريعة وإقامة العدل، ولا يكفي تحقق أحدها دون البقية",
+          "correctAnswer": "لأن شرعية الولاية تقوم على البيعة والالتزام بالشريعة وإقامة العدل، ولا يكفي تحقق أحدها دون البقية",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "إذا اشترك أفراد ينتمون إلى دول متعددة في اللغة والتاريخ والثقافة، فما الوصف الذي يعبر عن الرابط الجامع بينهم؟",
+        "type": "mcq",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "الأمة بوصفها رابطة حضارية وثقافية",
+        "correctAnswer": "الأمة بوصفها رابطة حضارية وثقافية",
+        "awardedScore": 0.25,
+        "reasoning": {
+          "answerCorrect": true,
+          "reasonCorrect": false,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن الاشتراك في الثقافة يؤدي إلى وحدة الجنسية بين الأفراد",
+          "correctAnswer": "لأن المقومات الحضارية قد تجمع أفرادًا تتجاوز روابطهم حدود الدولة الواحدة",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "ما وجه الاختلاف الجوهري بين مفهوم الدولة في الفقه الدستوري الحديث ومفهومها في الفكر السياسي الزيدي؟",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "المرجعية التي تستمد منها السلطة مشروعيتها",
+        "awardedScore": 1,
+        "reasoning": {
+          "answerCorrect": true,
+          "reasonCorrect": true,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأنهما يتفقان في مقومات الدولة ويختلفان في الأساس الذي تستند إليه شرعية السلطة",
+          "correctAnswer": "لأنهما يتفقان في مقومات الدولة ويختلفان في الأساس الذي تستند إليه شرعية السلطة",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "لا يتعارض قبول الدولة التزامات دولية بإرادتها الحرة مع سيادتها الخارجية، ما دام لا يؤدي إلى زوال شخصيتها القانونية أو استقلالها السياسي.",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "صح",
+        "awardedScore": 1,
+        "reasoning": {
+          "answerCorrect": true,
+          "reasonCorrect": true,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن قبول الالتزامات بإرادة مستقلة لا يعني خضوع الدولة لسلطة دولة أخرى",
+          "correctAnswer": "لأن قبول الالتزامات بإرادة مستقلة لا يعني خضوع الدولة لسلطة دولة أخرى",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "يتفق توسع الدور السياسي والاقتصادي والإداري للدولة في التجارب الاشتراكية التاريخية مع توقع النظرية الماركسية باضمحلال الدولة.",
+        "type": "tf",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "صح",
+        "correctAnswer": "خطأ",
+        "awardedScore": 0,
+        "reasoning": {
+          "answerCorrect": false,
+          "reasonCorrect": false,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن النظرية تجعل استمرار الدولة وتوسع وظائفها غاية نهائية للتطور الاجتماعي",
+          "correctAnswer": "لأن توسع وظائف الدولة يناقض الاتجاه نحو اضمحلالها الذي توقعته النظرية بزوال الانقسام الطبقي",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "إذا ظهر احتكار للسلع واستيلاء على أموال الآخرين بغير حق، فما الموقف الذي يتفق مع وظيفة الدولة في المذهب الزيدي؟",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "منع الاحتكار ورد الحقوق المغتصبة وتنظيم الأسعار عند الحاجة",
+        "awardedScore": 1,
+        "reasoning": {
+          "answerCorrect": true,
+          "reasonCorrect": true,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن مشروعية الانتفاع بالأموال وتحقيق العدل يقتضيان رد المظالم ومنع الاستغلال",
+          "correctAnswer": "لأن مشروعية الانتفاع بالأموال وتحقيق العدل يقتضيان رد المظالم ومنع الاستغلال",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "أي التصورات الآتية يعبر عن نظرية جون لوك في العلاقة بين الحاكم والمحكوم؟",
+        "type": "mcq",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "الحاكم نتيجة للعقد ويتمتع بسلطات واسعة لحفظ النظام",
+        "correctAnswer": "الحاكم طرف في العقد وتظل سلطته مقيدة بحماية الحقوق الطبيعية",
+        "awardedScore": 0,
+        "reasoning": {
+          "answerCorrect": false,
+          "reasonCorrect": false,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن الانقسام الطبقي عند لوك يمثل الأساس الذي نشأت عليه السلطة السياسية",
+          "correctAnswer": "لأن الغاية من إنشاء الدولة عند لوك حماية الحقوق الطبيعية التي يهددها غياب سلطة تنفذ القانون الطبيعي",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "اتحدت دولتان تحت رئاسة واحدة، واحتفظت كل منهما بدستورها وقوانينها وحكومتها وسيادتها الداخلية، بينما انتقلت السيادة الخارجية إلى شخصية دولية جديدة. فما نوع هذا الاتحاد؟",
+        "type": "mcq",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "الاتحاد الشخصي",
+        "correctAnswer": "الاتحاد الفعلي",
+        "awardedScore": 0,
+        "reasoning": {
+          "answerCorrect": false,
+          "reasonCorrect": false,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن الدول تنظم مصالحها المشتركة مع احتفاظ كل منها باستقلالها الدولي الكامل",
+          "correctAnswer": "لأن الاتحاد يجمع بين احتفاظ الدول بسيادتها الداخلية ووحدة تمثيلها الخارجي",
+          "mode": "graded"
+        }
+      }
+    ],
+    "tabSwitchCount": 6
   }
 ]
