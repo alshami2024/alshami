@@ -17196,5 +17196,40 @@
       }
     ],
     "tabSwitchCount": 0
+  },
+  {
+    "examTitle": "الاختبار القصير لمادة النحو تجريبي الثاني عشر 2026م",
+    "studentName": "عبدالرقيب الشامي",
+    "deviceId": "DEV-NJPL9YU75-mk2fbq1g",
+    "submissionDate": "2026-12-14T19:23:58.080Z",
+    "mcqScore": {
+      "correct": 4,
+      "total": 4
+    },
+    "essayScore": {
+      "totalScore": 0,
+      "totalMax": 0
+    },
+    "answers": [
+      {
+        "question": "<span>صوّب ما تحته خط: </span>حضر المعلمان <u class=\"correction-wrong\" style=\"font-weight:bold;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;background:#fff1b8;color:#222;\">كليهما</u>.",
+        "type": "correction",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "كلاهما",
+        "correctAnswer": "كلاهما"
+      },
+      {
+        "question": "<span>صوّب ما تحته خط: </span>ما أعظم <u class=\"correction-wrong\" style=\"font-weight:bold;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;background:#fff1b8;color:#222;\">المسلمون</u> في عصور ارتقائهم.",
+        "type": "correction",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "المسلمين",
+        "correctAnswer": "المسلمين"
+      }
+    ],
+    "tabSwitchCount": 0
   }
 ]
