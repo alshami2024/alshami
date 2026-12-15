@@ -1,0 +1,37 @@
+[
+  {
+    "examTitle": "اختبار",
+    "studentName": "عبدالرقيب الشامي",
+    "deviceId": "DEV-NJPL9YU75-mk2fbq1g",
+    "submissionDate": "2026-12-15T10:59:17.286Z",
+    "mcqScore": {
+      "correct": 2,
+      "total": 2
+    },
+    "essayScore": {
+      "totalScore": 0,
+      "totalMax": 0
+    },
+    "answers": [
+      {
+        "question": "<span>صوّب الخطأ في العبارة: </span>حضر الطلاب كلهم أجمعين",
+        "type": "correction",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "أجمعون",
+        "correctAnswer": "أجمعون"
+      },
+      {
+        "question": "<span>صوّب الخطأ في العبارة: </span>نجح الطالبان كليهما",
+        "type": "correction",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "كلاهما",
+        "correctAnswer": "كلاهما"
+      }
+    ],
+    "tabSwitchCount": 1
+  }
+]
