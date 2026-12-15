@@ -1,0 +1,179 @@
+[
+  {
+    "examTitle": "اختبار جامعي - التوابع في النحو العربي",
+    "studentName": "عبدالرقيب الشامي",
+    "deviceId": "DEV-M2QS9A7DB-mu1jrqyu",
+    "submissionDate": "2026-12-15T13:11:29.241Z",
+    "mcqScore": {
+      "correct": 10,
+      "total": 12
+    },
+    "essayScore": {
+      "totalScore": 0,
+      "totalMax": 0
+    },
+    "answers": [
+      {
+        "question": "يستلزم قولنا: «وصلَ خالدٌ وعليٌّ» أن يكون وصول خالد سابقاً لوصول علي.",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "خطأ",
+        "awardedScore": 1,
+        "reasoning": {
+          "answerCorrect": true,
+          "reasonCorrect": true,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن الواو تفيد مطلق الجمع في الحكم دون أن تستلزم ترتيباً زمنياً.",
+          "correctAnswer": "لأن الواو تفيد مطلق الجمع في الحكم دون أن تستلزم ترتيباً زمنياً.",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "ما الضبط الصحيح للنعت السببي في قولنا: «مررتُ بطالبتينِ ........ أخوهما»؟",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "مجتهدٍ",
+        "awardedScore": 1,
+        "reasoning": {
+          "answerCorrect": true,
+          "reasonCorrect": true,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن النعت السببي يتبع منعوته في الإعراب، ويلزم الإفراد، ويراعي جنس الاسم المرفوع بعده.",
+          "correctAnswer": "لأن النعت السببي يتبع منعوته في الإعراب، ويلزم الإفراد، ويراعي جنس الاسم المرفوع بعده.",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "<span>صوّب ما تحته خط: </span>في قولنا: «كرَّمتُ الطالباتِ المجتهداتِ»، علامة نصب النعت «المجتهداتِ» هي <u class=\"correction-wrong\" style=\"font-weight:bold;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;background:#fff1b8;color:#222;\">الفتحة</u>.",
+        "type": "correction",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "الكسرة",
+        "correctAnswer": "الكسرة / الكسرة الظاهرة / الكسرة نيابة عن الفتحة / الكسرة النائبة عن الفتحة / الكسرة الظاهرة نيابة عن الفتحة / الكسرة بدلاً من الفتحة / كسرة"
+      },
+      {
+        "question": "أي الصيغ الآتية تحقق التوكيد المعنوي الصحيح في قولنا: «قرأتُ الرسالتينِ ........»؟",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "كلتيهما"
+      },
+      {
+        "question": "إذا كان النعت الحقيقي وصفاً مشتقاً رافعاً ضميراً مستتراً يعود على منعوته المثنى، فإنه يطابقه في التثنية.",
+        "type": "tf",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "خطأ",
+        "correctAnswer": "صح",
+        "awardedScore": 0,
+        "reasoning": {
+          "answerCorrect": false,
+          "reasonCorrect": true,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن النعت الحقيقي الرافع ضميراً مستتراً يطابق منعوته في الإفراد والتثنية والجمع.",
+          "correctAnswer": "لأن النعت الحقيقي الرافع ضميراً مستتراً يطابق منعوته في الإفراد والتثنية والجمع.",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "ما نوع البدل في قولنا: «أعجبني الباحثُ أسلوبُهُ»؟",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "بدل اشتمال",
+        "awardedScore": 1,
+        "reasoning": {
+          "answerCorrect": true,
+          "reasonCorrect": true,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن الأسلوب معنى متعلق بالباحث، وليس جزءاً مادياً منه ولا مطابقاً لذاته.",
+          "correctAnswer": "لأن الأسلوب معنى متعلق بالباحث، وليس جزءاً مادياً منه ولا مطابقاً لذاته.",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "يصح وقوع الفعل توكيداً لفظياً عند تكراره بقصد تقوية المعنى، كما في قولنا: «عادَ عادَ المسافرُ».",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "صح",
+        "awardedScore": 1,
+        "reasoning": {
+          "answerCorrect": true,
+          "reasonCorrect": true,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن التوكيد اللفظي يتحقق بإعادة اللفظ، ويجري في الأفعال كما يجري في الأسماء.",
+          "correctAnswer": "لأن التوكيد اللفظي يتحقق بإعادة اللفظ، ويجري في الأفعال كما يجري في الأسماء.",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "أي الجمل الآتية يدل حرف العطف فيها على الترتيب مع التراخي؟",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "دخلَ الأستاذُ ثمَّ الطلابُ.",
+        "awardedScore": 1,
+        "reasoning": {
+          "answerCorrect": true,
+          "reasonCorrect": true,
+          "attempted": true,
+          "confirmed": true,
+          "answer": "لأن حرف العطف يفيد تقدم وقوع الحدث الأول على الثاني مع وجود مهلة.",
+          "correctAnswer": "لأن حرف العطف يفيد تقدم وقوع الحدث الأول على الثاني مع وجود مهلة.",
+          "mode": "graded"
+        }
+      },
+      {
+        "question": "في قولنا: «مررتُ بزيدٍ وأحمدَ»، اشترك المعطوف والمعطوف عليه في الجر، مع اختلاف علامة الجر بينهما.",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "صح"
+      },
+      {
+        "question": "<span>صوّب ما تحته خط: </span>في قولنا: «حضرَ المديرُ نفسُهُ»، تُعرب كلمة «نفسُهُ» توكيداً <u class=\"correction-wrong\" style=\"font-weight:bold;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;background:#fff1b8;color:#222;\">لفظياً</u> مرفوعاً.",
+        "type": "correction",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "معنويا",
+        "correctAnswer": "معنوياً / معنوي / معنويًّا"
+      },
+      {
+        "question": "ما الوظيفة الدلالية الأساسية التي تميز عطف البيان عن النعت المشتق؟",
+        "type": "mcq",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "بيان صفة مشتقة قائمة بذات المتبوع.",
+        "correctAnswer": "توضيح المتبوع أو تخصيصه باسم جامد في الأصل."
+      },
+      {
+        "question": "كلمة «نصفَهُ» في قولنا: «قرأتُ الكتابَ نصفَهُ» بدل اشتمال؛ لأنها تدل على جزء من الكتاب.",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "خطأ"
+      }
+    ],
+    "tabSwitchCount": 0
+  }
+]
