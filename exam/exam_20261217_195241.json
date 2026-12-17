@@ -55,5 +55,65 @@
       }
     ],
     "tabSwitchCount": 3
+  },
+  {
+    "examTitle": "امتحان تكميلي",
+    "studentName": "جمال الشامي",
+    "deviceId": "DEV-1D1LKZ55W-mrwg89mw",
+    "submissionDate": "2026-12-17T17:53:01.262Z",
+    "mcqScore": {
+      "correct": 4,
+      "total": 10
+    },
+    "essayScore": {
+      "totalScore": 0,
+      "totalMax": 0
+    },
+    "answers": [
+      {
+        "question": "ما الأثر السياسي لمبدأ الأمر بالمعروف والنهي عن المنكر في النظام السياسي الزيدي؟",
+        "type": "mcq",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "تنظيم انتقال السلطة بين المؤسسات الرسمية",
+        "correctAnswer": "منح الأمة حق مراقبة السلطة وتقويمها"
+      },
+      {
+        "question": "يترتب على الاعتراف بالشخصية القانونية المستقلة للدولة إعفاء الحكام من المسؤولية الشخصية عن مخالفاتهم القانونية.",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "خطأ"
+      },
+      {
+        "question": "أي مما يأتي يعبر عن المدلول اللغوي للسياسة؟",
+        "type": "mcq",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "معالجة المدخلات وتحويلها إلى مخرجات",
+        "correctAnswer": "حسن تدبير شؤون الناس وتحقيق مصالحهم"
+      },
+      {
+        "question": "إذا تولى البرلمان ممارسة السلطة التشريعية مع احتفاظ الشعب بحق الاستفتاء والاقتراح والاعتراض الشعبي، فإن هذه الصورة تمثل:",
+        "type": "mcq",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "الديمقراطية النيابية",
+        "correctAnswer": "الديمقراطية شبه المباشرة"
+      },
+      {
+        "question": "يأتي العقل في ترتيب مصادر الاستدلال على وظيفة الدولة في المذهب الزيدي بعد الكتاب والسنة.",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "خطأ"
+      }
+    ],
+    "tabSwitchCount": 2
   }
 ]
