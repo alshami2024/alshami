@@ -1,0 +1,59 @@
+[
+  {
+    "examTitle": "امتحان تكميلي",
+    "studentName": "سلمان عبده الغرباني",
+    "deviceId": "DEV-TB3OQVBCU-mst7ncwv",
+    "submissionDate": "2026-12-17T17:19:03.457Z",
+    "mcqScore": {
+      "correct": 10,
+      "total": 10
+    },
+    "essayScore": {
+      "totalScore": 0,
+      "totalMax": 0
+    },
+    "answers": [
+      {
+        "question": "إذا تولى البرلمان ممارسة السلطة التشريعية مع احتفاظ الشعب بحق الاستفتاء والاقتراح والاعتراض الشعبي، فإن هذه الصورة تمثل:",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "الديمقراطية شبه المباشرة"
+      },
+      {
+        "question": "يترتب على الاعتراف بالشخصية القانونية المستقلة للدولة إعفاء الحكام من المسؤولية الشخصية عن مخالفاتهم القانونية.",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "خطأ"
+      },
+      {
+        "question": "أي مما يأتي يعبر عن المدلول اللغوي للسياسة؟",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "حسن تدبير شؤون الناس وتحقيق مصالحهم"
+      },
+      {
+        "question": "ما الأثر السياسي لمبدأ الأمر بالمعروف والنهي عن المنكر في النظام السياسي الزيدي؟",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "منح الأمة حق مراقبة السلطة وتقويمها"
+      },
+      {
+        "question": "يأتي العقل في ترتيب مصادر الاستدلال على وظيفة الدولة في المذهب الزيدي بعد الكتاب والسنة.",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "خطأ"
+      }
+    ],
+    "tabSwitchCount": 3
+  }
+]
