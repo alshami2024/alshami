@@ -115,5 +115,67 @@
       }
     ],
     "tabSwitchCount": 2
+  },
+  {
+    "examTitle": "امتحان تكميلي",
+    "studentName": "جمال",
+    "deviceId": "DEV-1D1LKZ55W-mrwg89mw",
+    "submissionDate": "2026-12-17T18:12:52.049Z",
+    "mcqScore": {
+      "correct": 0,
+      "total": 10
+    },
+    "essayScore": {
+      "totalScore": 0,
+      "totalMax": 0
+    },
+    "answers": [
+      {
+        "question": "يترتب على الاعتراف بالشخصية القانونية المستقلة للدولة إعفاء الحكام من المسؤولية الشخصية عن مخالفاتهم القانونية.",
+        "type": "tf",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "لم تتم الإجابة",
+        "correctAnswer": "خطأ"
+      },
+      {
+        "question": "يأتي العقل في ترتيب مصادر الاستدلال على وظيفة الدولة في المذهب الزيدي بعد الكتاب والسنة.",
+        "type": "tf",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "لم تتم الإجابة",
+        "correctAnswer": "خطأ"
+      },
+      {
+        "question": "إذا تولى البرلمان ممارسة السلطة التشريعية مع احتفاظ الشعب بحق الاستفتاء والاقتراح والاعتراض الشعبي، فإن هذه الصورة تمثل:",
+        "type": "mcq",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "لم تتم الإجابة",
+        "correctAnswer": "الديمقراطية شبه المباشرة"
+      },
+      {
+        "question": "ما الأثر السياسي لمبدأ الأمر بالمعروف والنهي عن المنكر في النظام السياسي الزيدي؟",
+        "type": "mcq",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "لم تتم الإجابة",
+        "correctAnswer": "منح الأمة حق مراقبة السلطة وتقويمها"
+      },
+      {
+        "question": "أي مما يأتي يعبر عن المدلول اللغوي للسياسة؟",
+        "type": "mcq",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 2,
+        "answer": "لم تتم الإجابة",
+        "correctAnswer": "حسن تدبير شؤون الناس وتحقيق مصالحهم"
+      }
+    ],
+    "tabSwitchCount": 0
   }
 ]
