@@ -95,5 +95,104 @@
       }
     ],
     "tabSwitchCount": 0
+  },
+  {
+    "examTitle": "الاختبار القصير لمقرر التفسير أول دعوة ٢٠٢٦م",
+    "studentName": "محمد عبد الرحمن جودة",
+    "deviceId": "DEV-RGSP9DALF-mxz3iiet",
+    "submissionDate": "2026-12-22T19:27:26.336Z",
+    "mcqScore": {
+      "correct": 8,
+      "total": 10
+    },
+    "essayScore": {
+      "totalScore": 0,
+      "totalMax": 0
+    },
+    "answers": [
+      {
+        "question": "<span style=\"font-family: Bader, sans-serif;\">قال تعالى: </span><span style=\"font-family: ATRADBDO, sans-serif;\">{فَلَمَّا قَضَى زَيْدٌ مِّنْهَا وَطَراً زَوَّجْنَاكَهَا}.</span><div><span style=\"font-family: ATRADBDO, sans-serif;\">من هو (زيد) المقصود في الآية؟ ومن هي المرأة التي تزوجها؟&nbsp;</span></div>",
+        "type": "mcq",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "زيد بن ثابت - خولة بنت ثعلبة",
+        "correctAnswer": "زيد بن حارثة - زينب بنت جحش"
+      },
+      {
+        "question": "عدة المطلقة غير المدخول بها:",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "لا عدة لها"
+      },
+      {
+        "question": "المراد بقوله تعالى: <span style=\"font-family: ATRADBDO, sans-serif;\">{غَيْرَ نَاظِرِينَ إِنَاهُ}:</span>",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "منتظرين وقت نضجه"
+      },
+      {
+        "question": "المرأة التي تسرى بها النبي صلى الله عليه وسلم هي:",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "مارية القبطية"
+      },
+      {
+        "question": "عدد الزوجات اللاتي كن في ذمة النبي صلى الله عليه وسلم عندما خيرهن:",
+        "type": "mcq",
+        "isCorrect": false,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "سبع",
+        "correctAnswer": "تسع"
+      },
+      {
+        "question": "المطلقة قبل الدخول بها إذا سمى لها الصداق، فلها:",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "نصف الصداق"
+      },
+      {
+        "question": "الأمة الكتابية تستبرأ بـ:",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "حيضة واحدة"
+      },
+      {
+        "question": "يجوز للنبي صلى الله عليه وسلم أن يتزوج بلا ولي وبلا مهر.&nbsp;",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "صح"
+      },
+      {
+        "question": "لا يصح طلاق الزوج لزوجته قبل أن يدخل بها.&nbsp;",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "خطأ"
+      },
+      {
+        "question": "لا يحل الزواج أبداً من زوجات النبي صلى الله عليه وسلم بعد وفاته.&nbsp;",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "صح"
+      }
+    ],
+    "tabSwitchCount": 0
   }
 ]
