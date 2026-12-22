@@ -17231,5 +17231,102 @@
       }
     ],
     "tabSwitchCount": 0
+  },
+  {
+    "examTitle": "الاختبار القصير لمقرر مناهج المفسرين أول دعوة ٢٠٢٦م",
+    "studentName": "عبدالرقيب الشامي",
+    "deviceId": "DEV-NJPL9YU75-mk2fbq1g",
+    "submissionDate": "2026-12-22T18:44:27.820Z",
+    "mcqScore": {
+      "correct": 10,
+      "total": 10
+    },
+    "essayScore": {
+      "totalScore": 0,
+      "totalMax": 0
+    },
+    "answers": [
+      {
+        "question": "تعريف التفسير في اللغة:",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "الكشف والإيضاح والتبيين"
+      },
+      {
+        "question": "الترجمة الحرفية بغير المثل:",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "ممكنة"
+      },
+      {
+        "question": "(التأويل والتفسير بمعنى واحد) اختار هذا القول:",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "أبو عبيد"
+      },
+      {
+        "question": "حكم الترجمة التفسيرية:",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "تجوز"
+      },
+      {
+        "question": "(نقل الكلام من لغة إلى لغة أخرى مع مراعاة الموافقة في النظم والترتيب، والمحافظة على جميع معاني). يسمى:",
+        "type": "mcq",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "الترجمة الحرفية"
+      },
+      {
+        "question": "اختار المؤلف في التفريق بين التفسير والتأويل: أن التأويل ما كان راجعاً إلى الرواية، والتفسير ما كان راجعاً إلى الدراية.&nbsp;",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "خطأ"
+      },
+      {
+        "question": "الترجمة الحرفية لا تجوز مطلقا سواء أكانت بالمثل أو بغير المثل.&nbsp;",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "صح"
+      },
+      {
+        "question": "التأويل عند السلف هو: (صرف اللفظ عن المعنى الراجح إلى المعنى المرجوح لدليل يقترن به).&nbsp;",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "خطأ"
+      },
+      {
+        "question": "قال تعالى: {هَلْ يَنظُرُونَ إِلاَّ تَأْوِيلَهُ يَوْمَ يَأْتِي تَأْوِيلُهُ}. معنى التأويل: وقوع المخبر به.&nbsp;",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "صح"
+      },
+      {
+        "question": "التفسير اصطلاحاً هو: علم يبحث عن مراد الله تعالى بقدر الطاقة البشرية.",
+        "type": "tf",
+        "isCorrect": true,
+        "isGraded": true,
+        "maxScore": 1,
+        "answer": "صح"
+      }
+    ],
+    "tabSwitchCount": 0
   }
 ]
