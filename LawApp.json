@@ -1842,8 +1842,27 @@
   ],
   "settings": {
     "semTitle": "الفصل الدراسي الثاني 2027/2026",
-    "semStartDate": "2026-06-06",
-    "semWeeks": 12,
+    "semStartDate": "2026-11-01",
+    "semWeeks": 10,
     "lectureHours": 3
-  }
+  },
+  "institution": {
+    "assignments": [],
+    "meetings": [],
+    "documents": [],
+    "personnel": [],
+    "dues": [],
+    "students": [],
+    "quality": [],
+    "assets": [],
+    "training": [],
+    "exams": [],
+    "audit": [],
+    "reports": [],
+    "calendar": {
+      "start": "2026-06-06",
+      "weeks": 14
+    }
+  },
+  "schemaVersion": 4
 }
