@@ -1714,7 +1714,8 @@
       "attendance": {
         "1": true,
         "3": true,
-        "4": true
+        "4": true,
+        "5": true
       }
     },
     {
@@ -1728,7 +1729,8 @@
       "attendance": {
         "1": true,
         "3": true,
-        "4": true
+        "4": true,
+        "5": true
       }
     },
     {
@@ -1840,6 +1842,7 @@
       "attendance": {
         "1": true,
         "4": true,
+        "5": true,
         "12": true
       }
     },
