@@ -1578,7 +1578,9 @@
       "year": "الثاني",
       "doctor": "أ. محمد الظاهري",
       "room": "C6",
-      "attendance": {}
+      "attendance": {
+        "7": true
+      }
     },
     {
       "id": 1793466807951,
