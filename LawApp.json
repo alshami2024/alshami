@@ -1569,7 +1569,8 @@
       "doctor": "قـ. جياب الحدي",
       "room": "C6",
       "attendance": {
-        "6": true
+        "6": true,
+        "7": true
       }
     },
     {
