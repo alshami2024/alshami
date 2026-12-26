@@ -1568,7 +1568,9 @@
       "year": "الثاني",
       "doctor": "قـ. جياب الحدي",
       "room": "C6",
-      "attendance": {}
+      "attendance": {
+        "6": true
+      }
     },
     {
       "id": 1793466836559,
