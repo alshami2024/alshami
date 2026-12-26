@@ -1526,7 +1526,8 @@
       "room": "C5",
       "attendance": {
         "2": true,
-        "7": true
+        "7": true,
+        "8": true
       }
     },
     {
@@ -1551,7 +1552,8 @@
       "room": "الغراس",
       "attendance": {
         "2": true,
-        "7": true
+        "7": true,
+        "8": true
       }
     },
     {
