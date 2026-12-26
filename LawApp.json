@@ -1512,7 +1512,8 @@
       "attendance": {
         "1": true,
         "2": true,
-        "3": true
+        "3": true,
+        "4": true
       }
     },
     {
@@ -1644,6 +1645,7 @@
         "1": true,
         "2": true,
         "3": true,
+        "4": true,
         "6": true,
         "7": true
       }
@@ -1658,6 +1660,7 @@
       "room": "عامر عبدالوهاب",
       "attendance": {
         "3": true,
+        "4": true,
         "6": true,
         "7": true
       }
