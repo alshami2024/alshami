@@ -1676,7 +1676,9 @@
       "year": "الرابع",
       "doctor": "د. وليد صالح",
       "room": "C1",
-      "attendance": {}
+      "attendance": {
+        "3": true
+      }
     },
     {
       "id": 1793466637871,
