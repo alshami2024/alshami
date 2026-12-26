@@ -1751,7 +1751,8 @@
       "doctor": "د. عمار النهام",
       "room": "C4",
       "attendance": {
-        "1": true
+        "1": true,
+        "2": true
       }
     },
     {
