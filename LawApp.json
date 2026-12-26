@@ -1573,6 +1573,7 @@
       "doctor": "قـ. جياب الحدي",
       "room": "C6",
       "attendance": {
+        "2": true,
         "6": true,
         "7": true
       }
@@ -1717,7 +1718,9 @@
       "year": "الثاني",
       "doctor": "د. وليد صالح",
       "room": "عامر عبدالوهاب",
-      "attendance": {}
+      "attendance": {
+        "1": true
+      }
     },
     {
       "id": 1793466420256,
