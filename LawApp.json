@@ -1523,7 +1523,8 @@
       "doctor": "د. علي الصباري",
       "room": "C5",
       "attendance": {
-        "2": true
+        "2": true,
+        "7": true
       }
     },
     {
@@ -1547,7 +1548,8 @@
       "doctor": "د. علي الصباري",
       "room": "الغراس",
       "attendance": {
-        "2": true
+        "2": true,
+        "7": true
       }
     },
     {
