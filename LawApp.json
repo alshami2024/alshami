@@ -1578,6 +1578,7 @@
       "doctor": "د. عبدالله الصباري",
       "room": "الغراس",
       "attendance": {
+        "3": true,
         "4": true,
         "5": true,
         "8": true
@@ -1832,6 +1833,7 @@
       "doctor": "د. دحان القريطي",
       "room": "C1",
       "attendance": {
+        "4": true,
         "6": true,
         "7": true,
         "8": true
