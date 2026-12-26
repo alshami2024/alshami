@@ -1561,6 +1561,7 @@
       "room": "الغراس",
       "attendance": {
         "2": true,
+        "5": true,
         "6": true,
         "7": true,
         "8": true
@@ -1575,6 +1576,7 @@
       "doctor": "د. عبدالله الصباري",
       "room": "الغراس",
       "attendance": {
+        "5": true,
         "8": true
       }
     },
