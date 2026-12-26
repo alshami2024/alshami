@@ -1545,6 +1545,7 @@
       "room": "الغراس",
       "attendance": {
         "2": true,
+        "3": true,
         "4": true,
         "5": true,
         "6": true,
@@ -1562,6 +1563,7 @@
       "room": "الغراس",
       "attendance": {
         "2": true,
+        "3": true,
         "4": true,
         "5": true,
         "6": true,
@@ -1818,6 +1820,7 @@
       "doctor": "د. وليد صالح",
       "room": "عامر عبدالوهاب",
       "attendance": {
+        "3": true,
         "4": true,
         "6": true,
         "7": true,
@@ -1833,6 +1836,7 @@
       "doctor": "د. دحان القريطي",
       "room": "C1",
       "attendance": {
+        "3": true,
         "4": true,
         "6": true,
         "7": true,
