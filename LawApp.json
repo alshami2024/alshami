@@ -1622,7 +1622,8 @@
       "doctor": "أ. عبدالرحمن العميسي",
       "room": "عامر عبدالوهاب",
       "attendance": {
-        "1": true
+        "1": true,
+        "2": true
       }
     },
     {
@@ -1825,6 +1826,7 @@
       "room": "C4",
       "attendance": {
         "1": true,
+        "2": true,
         "12": true
       }
     }
