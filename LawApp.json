@@ -1903,6 +1903,7 @@
       "doctor": "د. صادق آل قاسم",
       "room": "الشهيد الصماد",
       "attendance": {
+        "2": true,
         "3": true,
         "4": true,
         "6": true,
