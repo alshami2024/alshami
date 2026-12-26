@@ -1757,6 +1757,7 @@
         "3": true,
         "4": true,
         "5": false,
+        "7": true,
         "8": true
       }
     },
@@ -1818,6 +1819,7 @@
       "doctor": "د. دحان القريطي",
       "room": "C1",
       "attendance": {
+        "7": true,
         "8": true
       }
     },
