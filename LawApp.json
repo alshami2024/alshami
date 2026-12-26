@@ -1820,6 +1820,7 @@
       "doctor": "د. وليد صالح",
       "room": "عامر عبدالوهاب",
       "attendance": {
+        "2": true,
         "3": true,
         "4": true,
         "6": true,
@@ -1836,6 +1837,7 @@
       "doctor": "د. دحان القريطي",
       "room": "C1",
       "attendance": {
+        "2": true,
         "3": true,
         "4": true,
         "6": true,
