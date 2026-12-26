@@ -1642,7 +1642,8 @@
       "attendance": {
         "1": true,
         "2": true,
-        "3": true
+        "3": true,
+        "7": true
       }
     },
     {
@@ -1654,7 +1655,8 @@
       "doctor": "أ. صالح معزب",
       "room": "عامر عبدالوهاب",
       "attendance": {
-        "3": true
+        "3": true,
+        "7": true
       }
     },
     {
