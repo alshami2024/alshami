@@ -1835,6 +1835,7 @@
       "room": "C1",
       "attendance": {
         "1": true,
+        "4": true,
         "12": true
       }
     },
