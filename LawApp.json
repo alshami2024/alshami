@@ -1579,6 +1579,7 @@
       "doctor": "أ. محمد الظاهري",
       "room": "C6",
       "attendance": {
+        "6": true,
         "7": true
       }
     },
